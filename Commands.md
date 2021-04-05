@@ -23,6 +23,7 @@ Permission: alpsbte.review
 Permission: alpsbte.admin
 
 * `/plot <ID>` - Teleport to a plot
+* `/deleteplot <ID>` - Delete a plot
 * `/generateplot <ID>` - Generate a new plot
 * `/sethologram <Name>` - Sets the position of a hologram
 * `/preload` - Reloads config and holograms
