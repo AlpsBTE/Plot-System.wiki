@@ -24,6 +24,7 @@ Permission: alpsbte.admin
 
 * `/plot <ID>` - Teleport to a plot
 * `/deleteplot <ID>` - Delete a plot
+* `/cleanplot`, `/cleanplot <ID>` - Clean up / Refresh a plot due to bugs or updates
 * `/generateplot <ID>` - Generate a new plot
 * `/sethologram <Name>` - Sets the position of a hologram
 * `/preload` - Reloads config and holograms
