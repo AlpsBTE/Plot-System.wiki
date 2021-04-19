@@ -1,6 +1,6 @@
 A detail description of our MariaDB/MYSQL database structure. (It's not the best but it's honest work 👀)
 
-Updated for version `V1.1`
+Updated for `V1.1`
 
 ## Players Table
 
