@@ -1,7 +1,6 @@
 A detail description of our MariaDB/MYSQL database structure. (It's not the best but it's honest work 👀)
 
 ## Players Table
-Database Name: players
 
 ```
 create table players
@@ -18,7 +17,6 @@ create table players
 ```
 
 ## Plots Table
-Database Name: plots
 
 ```
 create table plots
@@ -38,7 +36,6 @@ create table plots
 ```
 
 ## City Projects Table
-Database Name: cityProjects
 
 ```
 create table cityProjects
@@ -54,7 +51,6 @@ create table cityProjects
 ```
 
 ## Reviews Table
-Database Name: reviews
 
 ```
 create table reviews
@@ -69,7 +65,6 @@ create table reviews
 ```
 
 ## Plot Difficulties Table
-Database Name: difficulty
 
 ```
 create table difficulties
