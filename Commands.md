@@ -4,7 +4,7 @@ A list of all commands and their functions.
 Permission: alspbte.plot
 
 * `/companion` - Open the Companion menu (Display all city projects, manage your ongoing projects and more...)
-* `/link` - Sends you the links of the plot you are currently on
+* `/links` - Sends you the links of the plot you are currently on
 * `/submit`, `/submit <ID>` - Submit a unfinished plot
 * `/undosubmit`, `/undosubmit <ID>` - Undo a submission of a unreviewed plot
 * `/abandon`, `/abandon <ID>` - Abandon a unfinished plot
