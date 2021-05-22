@@ -4,7 +4,7 @@ Updated for `V1.1`
 
 ## Players Table
 
-```
+```mysql
 create table players
 (
     uuid            varchar(36)   not null
@@ -20,7 +20,7 @@ create table players
 
 ## Plots Table
 
-```
+```mysql
 create table plots
 (
     idplot        int auto_increment
@@ -38,8 +38,9 @@ create table plots
 ```
 
 ## City Projects Table
+Change the country enum to whatever countries/regions you will use
 
-```
+```mysql
 create table cityProjects
 (
     idcityProject int auto_increment
@@ -54,7 +55,7 @@ create table cityProjects
 
 ## Reviews Table
 
-```
+```mysql
 create table reviews
 (
     id_review     int auto_increment
@@ -68,7 +69,7 @@ create table reviews
 
 ## Plot Difficulties Table
 
-```
+```mysql
 create table difficulties
 (
     iddifficulty     int auto_increment
