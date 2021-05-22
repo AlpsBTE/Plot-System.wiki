@@ -38,7 +38,8 @@ create table plots
 ```
 
 ## City Projects Table
-Change the country enum to whatever countries/regions you will use
+Change the country enum to whatever countries/regions you will use.
+
 Alternatively, you can also just use a string value instead of the enum as well.
 
 ```mysql
