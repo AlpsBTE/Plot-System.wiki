@@ -46,7 +46,7 @@ create table cityProjects
     idcityProject int auto_increment
         primary key,
     name          varchar(45)                   not null,
-    country       enum ('AT', 'CH', 'LI', 'IT') null,
+    country       enum ('AT', 'CH', 'LI') null,
     description   varchar(255)                  null,
     tags          varchar(45)                   null,
     visible       tinyint default 1             not null
