@@ -1,4 +1,4 @@
-# WORK IN PROGRESS
+# WIP
 
 Your database credentials and JdbcURL
 ```yaml
