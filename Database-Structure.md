@@ -30,6 +30,7 @@ create table plots
     status        enum ('unclaimed', 'unfinished', 'unreviewed', 'complete') default 'unclaimed' not null,
     score         varchar(100)                                                                   null,
     uuidplayer    varchar(36)                                                                    null,
+    uuidMembers   varchar(110)                                                                   null,
     iddifficulty  int                                                        default 1           not null,
     lastActivity  date                                                                           null,
     idreview      int                                                                            null,
