@@ -13,6 +13,11 @@ The path on your server, where all outline plot schematics are saved
 ```yaml
 outlines-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/
 ```
+Enable the use of FTP/SFTP.
+Set to true if one or more of your servers requires you to transfer using FTP.
+```yaml
+ftp-enabled: false
+```
 
 The lobby world name of the plot system.
 ```yaml
@@ -30,7 +35,6 @@ spawn-point:
 ```
 
 Holograms that are placed on your Lobby server
-ParkourLeaderboard is for using the LeakParkour plugin. Keep disabled unless you know what you are doing!
 ```yaml
 holograms:
   ScoreLeaderboard:
@@ -38,16 +42,6 @@ holograms:
     x: 573.5
     y: 84.5
     z: 518.5
-  ParkourLeaderboard:
-    enabled: false
-    x: 572.5
-    y: 84.5
-    z: 487.5
-  EventHologram:
-    enabled: false
-    x: 541.5
-    y: 85.0
-    z: 545.5
   BuildsLeaderboard:
     enabled: true
     x: 568.5
