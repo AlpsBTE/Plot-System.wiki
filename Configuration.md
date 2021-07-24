@@ -9,10 +9,6 @@ database:
   password: paswd
 ```
 
-The path on your server, where all outline plot schematics are saved
-```yaml
-outlines-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/
-```
 Enable the use of FTP/SFTP.
 Set to true if one or more of your servers requires you to transfer using FTP.
 ```yaml
