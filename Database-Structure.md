@@ -12,6 +12,7 @@ Updated for `V1.2`
 * `plotsystem_difficulties`
 * `plotsystem_plots`
 
+
 # plotsystem_ftp_configurations
 ![plotsystem_ftp_configurations](https://i.imgur.com/mur7B4L.png)
 <img alt="plotsystem_ftp_configurations" src="https://i.imgur.com/mur7B4L.png" width="400px">
@@ -47,6 +48,7 @@ name:       "AT",
 head_id:    "40404",
 ```
 
+
 # plotsystem_servers
 ![plotsystem_servers](https://i.imgur.com/uh0k5Zn.png)
 
@@ -60,6 +62,7 @@ This table is for all Terra servers.
 ftp_configuration_id:  1,
 name:                  nitrado-net-ftp
 ```
+
 
 # plotsystem_city_projects
 ![plotsystem_city_projects](https://i.imgur.com/IzJN9id.png)
@@ -83,17 +86,72 @@ visible:      1
 # plotsystem_builders
 ![plotsystem_builders](https://i.imgur.com/uEsdwGH.png)
 
-* `uuid` builder uuid
-* `name` builder name
-* `score`total accumulated number of points
-* `completed_plots` number of plots completed
-* `first_slot`, `second_slot` & `third_slot` 
+Table for builders, which can build on plots.
+
+* `uuid` builder uuid.
+* `name` builder name.
+* `score`total accumulated number of points.
+* `completed_plots` number of plots completed.
+* `first_slot`, `second_slot` & `third_slot` in each of these attributes one plot is store, this is to ensure that only 3 plots can be built at once. This value is NULL if the plot has no slot.
+
+### Example:
+```
+uuid:             "c36ceb6f-da46-43de-a49a-7137cd5d5552"
+name:             "JO_KIL"
+score:            153
+completed_plots:  37
+first_slot:       345
+second_slot:      NULL
+third_slot:       457
+```
+
 
 # plotsystem_reviews
 ![plotsystem_review](https://i.imgur.com/u8VjGwr.png)
 
+Reviews for a plot, multiple reviews can exist for one plot if a build is rejected.
+
+* `reviewer_uuid` the uuid of the player reviewing the plot
+* `rating` the rating of each category in a stringified array. Each category has a value from 0-5 (0-> plot is rejected, 1 -> worst, 5 -> best). There are 4 categories (accuracy, block pallete, detailing, technique).
+* `feedback` the written feedback of the plot
+* `review_date` timestamp when review is completed
+* `sent` boolean if the builder of the plot has recieved his review. This happens automatically when the builder joins the server.
+
+```
+reviewer_uuid:  "c36ceb6f-da46-43de-a49a-7137cd5d5552"
+rating:         "2, 4, 5, 3"
+feedback:       "nice plot (‾◡◝)"
+review_date:    2001-9-11
+sent:           1
+```
+
+
 # plotsystem_difficulties
 ![plotsystem_difficulties](https://i.imgur.com/dLtwiu4.png)
 
+Different difficulty tiers for the plots. Builders can only build on a certain difficulty if thier score is high enough.
+
+* `name` name of the difficulty.
+* `multiplier` score multiplier for this plot. The score is calculated by multiplying the review sum with this value.
+* `score_requirement` the minumum score a builder requires to build this plot
+
+```
+name:               "Literally Impossible"
+multiplier:         100000
+score_requirement:  1000
+```
+
+
 # plotsystem_plots
 ![plotsystem_plots](https://i.imgur.com/vXyZCwG.png)
+* `city_project_id`
+* `difficulty_id`
+* `review_id`
+* `owner_uuid`
+* `member_uuids`
+* `status`
+* `mc_coordinates`
+* ``
+
+
+
