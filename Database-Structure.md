@@ -153,8 +153,8 @@ score_requirement:  1000
 * `member_uuids` uuids of invited players. Stored as stringified array. Max ammount of invited players is 4. Is `NULL` if no players have been invited.
 * `status` the completion status of the plot.
 * `mc_coordinates` xyz-coordinates of the plot in the Terra-server. Stored as stringified array.
-* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot. Is 'Null' if the plot it not reviewed.
-* `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset. Is `Null` if the plot is not claimed or nobody has ever teleported to it.
+* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot. Is `NULL` if the plot it not reviewed.
+* `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset. Is `NULL` if the plot is not claimed or nobody has ever teleported to it.
 * `create_date` date when the plot has been created.
 * `create_player` uuid of the player who created this plot. Only architects are able to do this.
 * `pasted` if the plot has been pasted to the Terra 1:1 server.
