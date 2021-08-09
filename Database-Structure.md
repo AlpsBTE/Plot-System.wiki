@@ -119,7 +119,7 @@ Reviews for a plot, multiple reviews can exist for one plot if a build is reject
 ### Example:
 ```YAML
 reviewer_uuid:  "c36ceb6f-da46-43de-a49a-7137cd5d5552"
-rating:         "2, 4, 5, 3"
+rating:         "2,4,5,3"
 feedback:       "nice plot (‾◡◝)"
 review_date:    2001-9-11
 sent:           1
@@ -165,9 +165,9 @@ city_project_id:  3
 difficulty_id:    2
 review_id:        345
 owner_uuid:       "c36ceb6f-da46-43de-a49a-7137cd5d5552"
-member_uuids:     "0763064d-9763-423f-852a-e0d600aa7ddf, d2b93028-a86f-4030-8f11-a3b691618306"
+member_uuids:     "0763064d-9763-423f-852a-e0d600aa7ddf,d2b93028-a86f-4030-8f11-a3b691618306"
 status:           "completed"
-mc_coordinates:   "64567, -1564, 1456753"
+mc_coordinates:   "64567,-1564,1456753"
 score:            40
 last_activity:    2021-11-14
 create_date:      1985-07-18
