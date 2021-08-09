@@ -91,7 +91,7 @@ Table for builders, which can build on plots.
 * `name` builder name.
 * `score`total accumulated number of points.
 * `completed_plots` number of plots completed.
-* `first_slot`, `second_slot` & `third_slot` in each of these attributes one plot is store, this is to ensure that only 3 plots can be built at once. This value is NULL if the plot has no slot.
+* `first_slot`, `second_slot` & `third_slot` in each of these attributes one plot is store, this is to ensure that only 3 plots can be built at once. This value is `NULL` if the plot has no slot.
 
 ### Example:
 ```
@@ -148,13 +148,13 @@ score_requirement:  1000
 
 * `city_project_id` id of the city the plot is in.
 * `difficulty_id` id of the plot difficulty.
-* `review_id` id of the plots review. Is `Null` if no review has been submitted for this plot.
-* `owner_uuid` uuid of the plot owner. Is `Null` if building on this plot has not started.
-* `member_uuids` uuids of invited players. Stored as stringified array. Max ammount of invited players is 4. Is `Null` if no players have been invited.
+* `review_id` id of the plots review. Is `NULL` if no review has been submitted for this plot.
+* `owner_uuid` uuid of the plot owner. Is `NULL` if building on this plot has not started.
+* `member_uuids` uuids of invited players. Stored as stringified array. Max ammount of invited players is 4. Is `NULL` if no players have been invited.
 * `status` the completion status of the plot.
 * `mc_coordinates` xyz-coordinates of the plot in the Terra-server. Stored as stringified array.
-* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot.
-* `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset.
+* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot. Is 'Null' if the plot it not reviewed.
+* `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset. Is `Null` if the plot is not claimed or nobody has ever teleported to it.
 * `create_date` date when the plot has been created.
 * `create_player` uuid of the player who created this plot. Only architects are able to do this.
 * `pasted` if the plot has been pasted to the Terra 1:1 server.
