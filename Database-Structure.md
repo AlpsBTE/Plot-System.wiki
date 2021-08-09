@@ -15,7 +15,6 @@ Updated for `V1.2`
 
 # plotsystem_ftp_configurations
 ![plotsystem_ftp_configurations](https://i.imgur.com/mur7B4L.png)
-<img alt="plotsystem_ftp_configurations" src="https://i.imgur.com/mur7B4L.png" width="400px">
 
 Configuration data for the ftp servers. 
 
@@ -54,7 +53,7 @@ head_id:    "40404",
 
 This table is for all Terra servers. 
 
-* `ftp_configuration_id` the fpt server from which to paste from. Only leave blank if you use simbolic links. If two servers use the same fpt configuration, both will paste the schematic.
+* `ftp_configuration_id` the fpt server from which to paste from. Only leave blank if you use simbolic links. An ftp connection should only be used by one server, as this may otherwise lead to unexpected behaviour (pasting twice or inconsitently pasting to one server).
 * `name` name of the server.
 
 ### Example:
@@ -144,14 +143,31 @@ score_requirement:  1000
 
 # plotsystem_plots
 ![plotsystem_plots](https://i.imgur.com/vXyZCwG.png)
-* `city_project_id`
-* `difficulty_id`
-* `review_id`
-* `owner_uuid`
-* `member_uuids`
-* `status`
-* `mc_coordinates`
-* ``
 
+* `city_project_id` id of the city the plot is in.
+* `difficulty_id` id of the plot difficulty.
+* `review_id` id of the plots review. Is `Null` if no review has been submitted for this plot.
+* `owner_uuid` uuid of the plot owner. Is `Null` if building on this plot has not started.
+* `member_uuids` uuids of invited players. Stored as stringified array. Max ammount of invited players is 4. Is `Null` if no players have been invited.
+* `status` the completion status of the plot.
+* `mc_coordinates` xyz-coordinates of the plot in the Terra-server. Stored as stringified array.
+* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot.
+* `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset.
+* `create_date` date when the plot has been created.
+* `create_player` uuid of the player who created this plot. Only architects are able to do this.
+* `pasted` if the plot has been pasted to the Terra 1:1 server.
 
-
+```
+city_project_id:  3
+difficulty_id:    2
+review_id:        345
+owner_uuid:       "c36ceb6f-da46-43de-a49a-7137cd5d5552"
+member_uuids:     "0763064d-9763-423f-852a-e0d600aa7ddf, d2b93028-a86f-4030-8f11-a3b691618306"
+status:           "completed"
+mc_coordinates:   "64567, -1564, 1456753"
+score:            40
+last_activity:    2021-11-14
+create_date:      1985-07-18
+create_player:    "3db5b0e7-389c-485f-9d7a-42573a4ebd80"
+pasted:           1
+```
