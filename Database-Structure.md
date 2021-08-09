@@ -73,7 +73,7 @@ The city projects each contain a number of plots. Multiple buildsites can be pre
 * `description` build site description.
 * `visible` if the buildsite is shown to builders / can be build on.
 
-### Example
+### Example:
 ```
 country_id:   1
 name:         vienna city center
