@@ -22,11 +22,11 @@ Configuration data for the ftp servers.
 * `address`, `port`, `username` & `password` credentials for the fpt server.
 
 ### Example:
-```
+```YAML
 schematic_path:  "/plot-system/schematics"
 address:         "177.013"
-port:            22,
-username:        "jo_kil",
+port:            22
+username:        "jo_kil"
 password:        "********"
 ```
 
@@ -41,10 +41,10 @@ All countries within one Build team are stored in this table.
 * ``head_id`` is the id for the playerhead corresponding to the country flag. Player head ids can be found at [https://minecraft-heads.com/](https://minecraft-heads.com/). If no id is specified, a steve head will be used by default.
 
 ### Example:
-```
-server_id:  2,
-name:       "AT",
-head_id:    "40404",
+```YAML
+server_id:  2
+name:       "AT"
+head_id:    "40404"
 ```
 
 
@@ -57,9 +57,9 @@ This table is for all Terra servers.
 * `name` name of the server.
 
 ### Example:
-```
-ftp_configuration_id:  1,
-name:                  nitrado-net-ftp
+```YAML
+ftp_configuration_id:  1
+name:                  "nitrado-net-ftp"
 ```
 
 
@@ -74,10 +74,10 @@ The city projects each contain a number of plots. Multiple buildsites can be pre
 * `visible` if the buildsite is shown to builders / can be build on.
 
 ### Example:
-```
+```YAML
 country_id:   1
-name:         vienna city center
-description:  the center of the city of vienna
+name:         "vienna city center"
+description:  "the center of the city of vienna"
 visible:      1
 ```
 
@@ -94,7 +94,7 @@ Table for builders, which can build on plots.
 * `first_slot`, `second_slot` & `third_slot` in each of these attributes one plot is store, this is to ensure that only 3 plots can be built at once. This value is `NULL` if the plot has no slot.
 
 ### Example:
-```
+```YAML
 uuid:             "c36ceb6f-da46-43de-a49a-7137cd5d5552"
 name:             "JO_KIL"
 score:            153
@@ -117,7 +117,7 @@ Reviews for a plot, multiple reviews can exist for one plot if a build is reject
 * `sent` boolean if the builder of the plot has recieved his review. This happens automatically when the builder joins the server.
 
 ### Example:
-```
+```YAML
 reviewer_uuid:  "c36ceb6f-da46-43de-a49a-7137cd5d5552"
 rating:         "2, 4, 5, 3"
 feedback:       "nice plot (‾◡◝)"
@@ -136,7 +136,7 @@ Different difficulty tiers for the plots. Builders can only build on a certain d
 * `score_requirement` the minumum score a builder requires to build this plot
 
 ### Example:
-```
+```YAML
 name:               "Literally Impossible"
 multiplier:         100000
 score_requirement:  1000
@@ -153,14 +153,14 @@ score_requirement:  1000
 * `member_uuids` uuids of invited players. Stored as stringified array. Max ammount of invited players is 4. Is `NULL` if no players have been invited.
 * `status` the completion status of the plot.
 * `mc_coordinates` xyz-coordinates of the plot in the Terra-server. Stored as stringified array.
-* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif) all builders in this plot. Is `NULL` if the plot it not reviewed.
+* `score` the total score of this plot. This score is calculated by multiplying the sum of the review categories with the difficulty multiplier. The total score is then distributed evenly [among](https://cdn.discordapp.com/attachments/248446166927147009/863932960846905414/bte_twerk.gif "Impostor") all builders in this plot. Is `NULL` if the plot it not reviewed.
 * `last_activity` when the player last teleported to this plot. If this date is older than 14 days, the plot is automatically reset. Is `NULL` if the plot is not claimed or nobody has ever teleported to it.
 * `create_date` date when the plot has been created.
 * `create_player` uuid of the player who created this plot. Only architects are able to do this.
 * `pasted` if the plot has been pasted to the Terra 1:1 server.
 
 ### Example:
-```
+```YAML
 city_project_id:  3
 difficulty_id:    2
 review_id:        345
