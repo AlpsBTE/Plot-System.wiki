@@ -4,8 +4,8 @@ Updated for `V1.2`
 
 # Available Tables
 * `plotsystem_ftp_configurations`
-* `plotsystem_servers`
 * `plotsystem_countries`
+* `plotsystem_servers`
 * `plotsystem_city_projects`
 * `plotsystem_builders`
 * `plotsystem_reviews`
@@ -14,18 +14,80 @@ Updated for `V1.2`
 
 # plotsystem_ftp_configurations
 ![plotsystem_ftp_configurations](https://i.imgur.com/mur7B4L.png)
+<img alt="plotsystem_ftp_configurations" src="https://i.imgur.com/mur7B4L.png" width="400px">
 
-# plotsystem_servers
-![plotsystem_servers](https://i.imgur.com/uh0k5Zn.png)
+Configuration data for the ftp servers. 
+
+* `schematic_path` specifies the path to the schematic folder. If no path is specified, `/var/lib/Plot System/schematics` is used by default.
+* `address`, `port`, `username` & `password` credentials for the fpt server.
+
+### Example:
+```
+schematic_path:  "/plot-system/schematics"
+address:         "177.013"
+port:            22,
+username:        "jo_kil",
+password:        "********"
+```
+
 
 # plotsystem_countries
 ![plotsystem_countries](https://i.imgur.com/OhOrTOe.png)
 
+All countries within one Build team are stored in this table.
+
+* ``server_id`` refers to the server the country runs on.
+* ``name`` is the country ISO code.
+* ``head_id`` is the id for the playerhead corresponding to the country flag. Player head ids can be found at [https://minecraft-heads.com/](https://minecraft-heads.com/). If no id is specified, a steve head will be used by default.
+
+### Example:
+```
+server_id:  2,
+name:       "AT",
+head_id:    "40404",
+```
+
+# plotsystem_servers
+![plotsystem_servers](https://i.imgur.com/uh0k5Zn.png)
+
+This table is for all Terra servers. 
+
+* `ftp_configuration_id` the fpt server from which to paste from. Only leave blank if you use simbolic links. If two servers use the same fpt configuration, both will paste the schematic.
+* `name` name of the server.
+
+### Example:
+```
+ftp_configuration_id:  1,
+name:                  nitrado-net-ftp
+```
+
 # plotsystem_city_projects
 ![plotsystem_city_projects](https://i.imgur.com/IzJN9id.png)
 
+The city projects each contain a number of plots. Multiple buildsites can be present in a singe city.
+
+* `country_id` what country the city is in.
+* `name` build project name.
+* `description` build site description.
+* `visible` if the buildsite is shown to builders / can be build on.
+
+### Example
+```
+country_id:   1
+name:         vienna city center
+description:  the center of the city of vienna
+visible:      1
+```
+
+
 # plotsystem_builders
-![plotsystem_builders](https://i.imgur.com/HDq0uzr.png)
+![plotsystem_builders](https://i.imgur.com/uEsdwGH.png)
+
+* `uuid` builder uuid
+* `name` builder name
+* `score`total accumulated number of points
+* `completed_plots` number of plots completed
+* `first_slot`, `second_slot` & `third_slot` 
 
 # plotsystem_reviews
 ![plotsystem_review](https://i.imgur.com/u8VjGwr.png)
