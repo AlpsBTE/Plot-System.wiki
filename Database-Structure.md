@@ -116,6 +116,7 @@ Reviews for a plot, multiple reviews can exist for one plot if a build is reject
 * `review_date` timestamp when review is completed
 * `sent` boolean if the builder of the plot has recieved his review. This happens automatically when the builder joins the server.
 
+### Example:
 ```
 reviewer_uuid:  "c36ceb6f-da46-43de-a49a-7137cd5d5552"
 rating:         "2, 4, 5, 3"
@@ -134,6 +135,7 @@ Different difficulty tiers for the plots. Builders can only build on a certain d
 * `multiplier` score multiplier for this plot. The score is calculated by multiplying the review sum with this value.
 * `score_requirement` the minumum score a builder requires to build this plot
 
+### Example:
 ```
 name:               "Literally Impossible"
 multiplier:         100000
@@ -157,6 +159,7 @@ score_requirement:  1000
 * `create_player` uuid of the player who created this plot. Only architects are able to do this.
 * `pasted` if the plot has been pasted to the Terra 1:1 server.
 
+### Example:
 ```
 city_project_id:  3
 difficulty_id:    2
