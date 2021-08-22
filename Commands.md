@@ -35,7 +35,7 @@ Commands which can be given to reviewers.
 Commands which can be given to administrators.
 > **Permission: `plotsystem.admin.*`**
 
-* `/plot delete` `/plot delete <ID>` - Delete a plot from the system.
-* `/plot clean <All/ID>` - Clean up / Refresh a plot due to bugs or updates.
+* `/deleteplot <ID>` - Delete a plot from the system.
+* `/cleanplot <All/ID>` - Clean up / Refresh a plot due to bugs or updates.
 * `/sethologram <Name>` - Sets the position of a hologram
 * `/preload` - Reloads config and holograms
