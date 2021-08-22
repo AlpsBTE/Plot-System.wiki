@@ -1,30 +1,41 @@
 A list of all commands and their functions.
 
 ## General Commands
-Permission: alspbte.plot
+Commands which can be given to all players.
+> **Permission: `plotsystem.default.*`**
 
-* `/companion` - Open the Companion menu (Display all city projects, manage your ongoing projects and more...)
-* `/links` - Sends you the links of the plot you are currently on
-* `/submit`, `/submit <ID>` - Submit a unfinished plot
-* `/undosubmit`, `/undosubmit <ID>` - Undo a submission of a unreviewed plot
-* `/abandon`, `/abandon <ID>` - Abandon a unfinished plot
-* `/feedback <ID>` - Shows all feedback information of a plot (Points, Feedback and Reviewer)
-* `/plots`, `/plots <Player>` - Shows all plots of the given player
+* `/spawn` - Teleport to the spawn point.
+* `/companion` - Open the Companion menu (Display all city projects, manage your ongoing projects and more...).
+* `/plots`, `/plots <Player>` - Shows all plots of the given player.
+* `/tpll <lat> <lon>` - Teleport to a specific RL coordinate.
+
+## Plot Commands
+Commands which can be given to all players.
+> **Permission: `plotsystem.plot.*`**
+
+* `/plot help` - List all plot commands.
+* `/plot links` - Sends you the links of the plot you are currently on.
+* `/plot tp <ID>` - Teleport to a specific plot.
+* `/plot submit` `/plot submit <ID>` - Submit a unfinished plot.
+* `/plot abandon` `/plot abandon <ID>` - Abandons a unfinished plot.
+* `/plot feedback` `/plot feedback <ID>` - Shows all feedback information of a plot (Points, Feedback and Reviewer).
+* `/plot invite <Accept/Deny>` - Accept or deny a incoming invitation.
+* `/plot undosubmit` `/plot undoSubmit <ID>` - Undo a submission of a unreviewed plot.
 
 ## Reviewer Commands
-Permission: alpsbte.review
+Commands which can be given to reviewers.
+> **Permission: `plotsystem.review.*`**
 
-* `/review` - Open the review menu or review plot menu
-* `/undoreview <ID>` - Undo a review of a plot
-* `/sendfeedback <ID> <Text>` - Sets the feedback of a plot
-* `/edit` - Enables/disbles build permissions for reviewers on a plot
+* `/review` - Open the review menu or review plot menu.
+* `/undoreview <ID>` - Undo a review of a plot.
+* `/sendfeedback <ID> <Text>` - Updates feedback of a plot.
+* `/editplot` - Enables/disbles build permissions for reviewers on a plot.
 
 ## Admin Commands
-Permission: alpsbte.admin
+Commands which can be given to administrators.
+> **Permission: `plotsystem.admin.*`**
 
-* `/plot <ID>` - Teleport to a plot
-* `/deleteplot <ID>` - Delete a plot
-* `/cleanplot`, `/cleanplot <ID>` - Clean up / Refresh a plot due to bugs or updates
-* `/generateplot <ID>` - Generate a new plot
+* `/plot delete` `/plot delete <ID>` - Delete a plot from the system.
+* `/plot clean <All/ID>` - Clean up / Refresh a plot due to bugs or updates.
 * `/sethologram <Name>` - Sets the position of a hologram
 * `/preload` - Reloads config and holograms
