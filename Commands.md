@@ -30,7 +30,7 @@ Commands which can be given to reviewers.
 * `/review` - Open the review menu or review plot menu.
 * `/undoreview <ID>` - Undo a review of a plot.
 * `/sendfeedback <ID> <Text>` - Updates feedback of a plot.
-* `/editplot` - Enables/disbles build permissions for reviewers on a plot.
+* `/editplot` - Enables/disables build permissions for reviewers on a plot.
 
 ## Admin Commands
 Commands which can be given to administrators.
