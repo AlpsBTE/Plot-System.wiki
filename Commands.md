@@ -2,7 +2,6 @@ A list of all commands and their functions.
 
 ## General Commands
 Commands which can be given to all players.
-> **Permission: `plotsystem.default.*`**
 
 * `/spawn` - Teleport to the spawn point.
 * `/companion` - Open the Companion menu (Display all city projects, manage your ongoing projects and more...).
