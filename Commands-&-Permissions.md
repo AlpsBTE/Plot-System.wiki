@@ -40,3 +40,37 @@ Commands which can be given to administrators.
 * `/cleanplot <All/ID>` - Clean up / Refresh a plot due to bugs or updates.
 * `/sethologram <Name>` - Sets the position of a hologram
 * `/preload` - Reloads config and holograms
+
+## Admin Setup Commands
+Commands which can be given to administrators.
+> **Permission: `plotsystem.admin.pss.*`**
+
+### FTP-Configuration
+> **Permission: `plotsystem.admin.pss.ftp.*`**
+* `/pss ftp list`
+* `/pss ftp add <Address> <Port> <Username> <Password>`
+* `/pss ftp remove <FTP-ID>`
+* `/pss ftp setpath <FTP-ID> <Path>`
+
+### Server
+> **Permission: `plotsystem.admin.pss.server.*`**
+* `/pss server list`
+* `/pss server add <Name>`
+* `/pss server remove <Server-ID>`
+* `/pss server setftp <Server-ID> <FTP-ID/None>`
+
+### Country
+> **Permission: `plotsystem.admin.pss.country.*`**
+* `/pss country list`
+* `/pss country add <Server-ID> <Name>`
+* `/pss country remove <Country-ID>`
+* `/pss country sethead <Country-ID> <Head-ID>`
+
+### City
+> **Permission: `plotsystem.admin.pss.city.*`**
+* `/pss city list`
+* `/pss city add <Country-ID> <Name>`
+* `/pss city remove <City-ID>`
+* `/pss city setname <City-ID> <Name>`
+* `/pss city setdescription <City-ID> <Description>`
+* `/pss city setvisible <City-ID> <True/False>`
