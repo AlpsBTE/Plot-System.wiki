@@ -1,6 +1,6 @@
 A list of all commands and their functions.
 
-Each command has an individual permission depending on its name. For example, the command **/plot help** requires the permission `plotsystem.plot.help`.
+Each command has an individual permission depending on its name. For example, the command **/plot tp** requires the permission `plotsystem.plot.tp`.
 
 ## General Commands
 Commands which can be given to all players.
