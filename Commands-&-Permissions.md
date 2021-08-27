@@ -74,3 +74,10 @@ Commands which can be given to administrators.
 * `/pss city setname <City-ID> <Name>`
 * `/pss city setdescription <City-ID> <Description>`
 * `/pss city setvisible <City-ID> <True/False>`
+
+
+### Difficulty
+> **Permission: `plotsystem.admin.pss.difficulty.*`**
+* `/pss difficulty list`
+* `/pss difficulty setmultiplier <Difficulty-ID> <Multiplier>`
+* `/pss difficulty setrequirement <Difficulty-ID> <Score Requirement`
