@@ -1,6 +1,6 @@
 A detail description of our MariaDB/MYSQL database structure. (It's not the best but it's honest work 👀)
 
-Updated for `V1.2`
+Updated for `V2.0`
 
 # Available Tables
 * `plotsystem_ftp_configurations`
@@ -21,7 +21,7 @@ Configuration data for the ftp servers.
 * `schematic_path` specifies the path to the schematic folder. If no path is specified, `/var/lib/Plot System/schematics` is used by default.
 * `address`, `port`, `username` & `password` credentials for the fpt server.
 
-### Example:
+**Example:**
 ```YAML
 schematic_path:  "/plot-system/schematics"
 address:         "177.013"
@@ -40,7 +40,7 @@ All countries within one Build team are stored in this table.
 * ``name`` is the country ISO code.
 * ``head_id`` is the id for the playerhead corresponding to the country flag. Player head ids can be found at [https://minecraft-heads.com/](https://minecraft-heads.com/). If no id is specified, a steve head will be used by default.
 
-### Example:
+**Example:**
 ```YAML
 server_id:  2
 name:       "AT"
@@ -56,7 +56,7 @@ This table is for all Terra servers.
 * `ftp_configuration_id` the fpt server from which to paste from. Only leave blank if you use simbolic links. An ftp connection should only be used by one server, as this may otherwise lead to unexpected behaviour (pasting twice or inconsitently pasting to one server).
 * `name` name of the server.
 
-### Example:
+**Example:**
 ```YAML
 ftp_configuration_id:  1
 name:                  "nitrado-net-ftp"
@@ -73,7 +73,7 @@ The city projects each contain a number of plots. Multiple buildsites can be pre
 * `description` build site description.
 * `visible` if the buildsite is shown to builders / can be build on.
 
-### Example:
+**Example:**
 ```YAML
 country_id:   1
 name:         "vienna city center"
@@ -93,7 +93,7 @@ Table for builders, which can build on plots.
 * `completed_plots` number of plots completed.
 * `first_slot`, `second_slot` & `third_slot` in each of these attributes one plot is store, this is to ensure that only 3 plots can be built at once. This value is `NULL` if the plot has no slot.
 
-### Example:
+**Example:**
 ```YAML
 uuid:             "c36ceb6f-da46-43de-a49a-7137cd5d5552"
 name:             "JO_KIL"
@@ -116,7 +116,7 @@ Reviews for a plot, multiple reviews can exist for one plot if a build is reject
 * `review_date` timestamp when review is completed
 * `sent` boolean if the builder of the plot has recieved his review. This happens automatically when the builder joins the server.
 
-### Example:
+**Example:**
 ```YAML
 reviewer_uuid:  "c36ceb6f-da46-43de-a49a-7137cd5d5552"
 rating:         "2,4,5,3"
@@ -135,7 +135,7 @@ Different difficulty tiers for the plots. Builders can only build on a certain d
 * `multiplier` score multiplier for this plot. The score is calculated by multiplying the review sum with this value.
 * `score_requirement` the minumum score a builder requires to build this plot
 
-### Example:
+**Example:**
 ```YAML
 name:               "Literally Impossible"
 multiplier:         100000
@@ -159,7 +159,7 @@ score_requirement:  1000
 * `create_player` uuid of the player who created this plot. Only architects are able to do this.
 * `pasted` if the plot has been pasted to the Terra 1:1 server.
 
-### Example:
+**Example:**
 ```YAML
 city_project_id:  3
 difficulty_id:    2
