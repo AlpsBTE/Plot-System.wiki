@@ -2,7 +2,7 @@ A detail description of our MariaDB/MYSQL database structure. (It's not the best
 
 Updated for `V2.0`
 
-# Available Tables
+# Tables
 * `plotsystem_ftp_configurations`
 * `plotsystem_countries`
 * `plotsystem_servers`
@@ -13,7 +13,7 @@ Updated for `V2.0`
 * `plotsystem_plots`
 
 
-# plotsystem_ftp_configurations
+## plotsystem_ftp_configurations
 ![plotsystem_ftp_configurations](https://i.imgur.com/mur7B4L.png)
 
 Configuration data for the ftp servers. 
@@ -31,7 +31,7 @@ password:        "********"
 ```
 
 
-# plotsystem_countries
+## plotsystem_countries
 ![plotsystem_countries](https://i.imgur.com/OhOrTOe.png)
 
 All countries within one Build team are stored in this table.
@@ -48,7 +48,7 @@ head_id:    "40404"
 ```
 
 
-# plotsystem_servers
+## plotsystem_servers
 ![plotsystem_servers](https://i.imgur.com/uh0k5Zn.png)
 
 This table is for all Terra servers. 
@@ -63,7 +63,7 @@ name:                  "nitrado-net-ftp"
 ```
 
 
-# plotsystem_city_projects
+## plotsystem_city_projects
 ![plotsystem_city_projects](https://i.imgur.com/IzJN9id.png)
 
 The city projects each contain a number of plots. Multiple buildsites can be present in a singe city.
@@ -82,7 +82,7 @@ visible:      1
 ```
 
 
-# plotsystem_builders
+## plotsystem_builders
 ![plotsystem_builders](https://i.imgur.com/uEsdwGH.png)
 
 Table for builders, which can build on plots.
@@ -105,7 +105,7 @@ third_slot:       457
 ```
 
 
-# plotsystem_reviews
+## plotsystem_reviews
 ![plotsystem_review](https://i.imgur.com/u8VjGwr.png)
 
 Reviews for a plot, multiple reviews can exist for one plot if a build is rejected.
@@ -126,7 +126,7 @@ sent:           1
 ```
 
 
-# plotsystem_difficulties
+## plotsystem_difficulties
 ![plotsystem_difficulties](https://i.imgur.com/dLtwiu4.png)
 
 Different difficulty tiers for the plots. Builders can only build on a certain difficulty if thier score is high enough.
@@ -143,7 +143,7 @@ score_requirement:  1000
 ```
 
 
-# plotsystem_plots
+## plotsystem_plots
 ![plotsystem_plots](https://i.imgur.com/vXyZCwG.png)
 
 * `city_project_id` id of the city the plot is in.
