@@ -11,6 +11,6 @@ Please choose your topic from the sidebar on the right or get started with the [
 
 ## Resources
 * [Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)
-* [Commands](https://github.com/AlpsBTE/Plot-System/wiki/Commands)
+* [Commands](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)
 * [Configuration](https://github.com/AlpsBTE/Plot-System/wiki/Configuration)
 * [Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)
