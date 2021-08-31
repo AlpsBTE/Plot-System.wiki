@@ -59,7 +59,11 @@ the database is created automatically
 either use ftp to communicate terra <=> plot server or use just place the files directly into the given directory (for example: use symbolic links if its on the same machine / vps)
 if you use ftp, use at least one ftp config (see commands)
 /pss ftp add
-then set path
+then set path /pss ftp setpath
 
+then add a server (preferably use bungee server name)
 
-you have to create at, then one server, then one city project
+then create a country
+then create a city project
+
+dont create a plot with a vanilla client atm
