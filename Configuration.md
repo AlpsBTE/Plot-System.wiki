@@ -1,71 +1,83 @@
-# WIP
+# Configuration
+## Config
+The lobby world, where all players are teleported to, whenever they join or leave a plot\
+[default] -> Uses the default multiverse spawn world
+```yaml
+spawn-world: default
+```
 
-Your database credentials and JdbcURL
+Keep updated about newer versions
+```yaml
+check-for-updates: true
+```
+
+Enable score requirement to restrict players to certain plot difficulties\
+Prevents beginners from generating difficult plots
+```yaml
+enable-score-requirement: true
+```
+
+Enables special dev tools and features for development\
+**NOTE:** Do not change if you do not know what you are doing
+```yaml
+dev-mode: false
+```
+
+### Database
+Supported databases are MySQL and MariaDB\
+If you use MySQL change `mariadb` in **url** to `mysql`
 ```yaml
 database:
-  url: jdbc:mariadb://adress:port/
-  name: databasename
-  username: user
-  password: paswd
+  url: jdbc:mariadb://adress:3306/
+  dbname: plotsystem
+  username: plotsystem
+  password: minecraft
 ```
 
-Enable the use of FTP/SFTP.
-Set to true if one or more of your servers requires you to transfer using FTP.
-```yaml
-ftp-enabled: false
-```
-
-The lobby world name of the plot system.
-```yaml
-lobby-world: HUB
-```
-
-The spawn coordinates on the lobby world, where all users are teleported to, whenever they join or leave a plot
-```yaml
-spawn-point:
-  x: 589.5
-  y: 79.0625
-  z: 497.5
-  yaw: 45
-  pitch: 0
-```
-
-Holograms that are placed on your Lobby server
+### Holograms (Extension)
+Use holograms to show plot statistics in the spawn world\
+**NOTE:** Requires the HolographicDisplays plugin to work
 ```yaml
 holograms:
-  ScoreLeaderboard:
-    enabled: true
-    x: 573.5
-    y: 84.5
-    z: 518.5
-  BuildsLeaderboard:
-    enabled: true
-    x: 568.5
-    y: 84.5
-    z: 513.5
+  # Displays the top 10 builders with the highest score
+  score-leaderboard:
+    enabled: false
+    x: 0
+    y: 0
+    z: 0
+  # Displays the top 10 players with the most completed plots
+  plots-leaderboard:
+    enabled: false
+    x: 0
+    y: 0
+    z: 0
 ```
 
-The countries that will be asigned to your city projects
-- head-id: This is the HeadDataBase ID of the head that you want to be displayed for this country/region
-- finished-schematic-path: The path on your server, where all finished plot schematics of that country are saved. (for when you have multiple servers for different regions)
+Switch hologram statistics between different time stamps\
+[interval] -> default: 5 seconds
 ```yaml
-countries:
-    AT:
-        head-id: 4397
-        finished-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/finishedPlots/
-    CH:
-        head-id: 32348
-        finished-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/finishedPlots/
-    LI:
-        head-id: 26174
-        finished-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/finishedPlots/
-    IT:
-        head-id: 21903
-        finished-schematic-path: /home/container/plugins/AlpsBTE-PlotSystem/plots/finishedPlots/
+display-options:
+  interval: 5
+  show-daily: false
+  show-weekly: true
+  show-monthly: true
+  show-yearly: false
 ```
 
-The command that the player will automatically execute when pressing the navigator item in the companion.
-_Note: just remove the "/" from whatever command you want to use. "/navigator" for example would just be "navigator"_
+### Navigator
+The command that the player will automatically execute when pressing the navigator item in the companion\
+**NOTE:** Remove the "/" from whatever command you want to use
 ```yaml
-navigator-command: navigator
+navigator:
+  item: NETHER_STAR
+  name: Navigator
+  description: Open the navigator menu
+  command: navigator
+```
+
+## Formatting
+```yaml
+message-prefix: §7§l>>
+info-colour: §a
+error-colour: §c
 ```
