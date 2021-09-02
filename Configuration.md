@@ -1,5 +1,4 @@
-# Configuration
-## Config
+# Config
 The lobby world, where all players are teleported to, whenever they join or leave a plot\
 [default] -> Uses the default multiverse spawn world
 ```yaml
@@ -23,7 +22,7 @@ Enables special dev tools and features for development\
 dev-mode: false
 ```
 
-### Database
+## Database
 Supported databases are MySQL and MariaDB\
 If you use MySQL change `mariadb` in **url** to `mysql`
 ```yaml
@@ -34,7 +33,7 @@ database:
   password: minecraft
 ```
 
-### Holograms (Extension)
+## Holograms (Extension)
 Use holograms to show plot statistics in the spawn world\
 **NOTE:** Requires the HolographicDisplays plugin to work
 ```yaml
@@ -64,7 +63,7 @@ display-options:
   show-yearly: false
 ```
 
-### Navigator
+## Navigator
 The command that the player will automatically execute when pressing the navigator item in the companion\
 **NOTE:** Remove the "/" from whatever command you want to use
 ```yaml
