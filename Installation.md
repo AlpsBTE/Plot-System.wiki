@@ -1,6 +1,6 @@
 # Before we begin - Requirements
 You will need to have the following things for the Plot System to work:
-- 1 Terra121 / Terra++ Minecraft Server
+- at least 1 Terra121 / Terra++ Minecraft Server
 - 1 Vanilla Spigot Minecraft Server - this is where the Plot System will run
 - 1 MariaDB (MySQL) Database
 
