@@ -6,11 +6,3 @@ The plot system gives every player the opportunity to participate in the project
 
 This Documentation is meant to help server admins setup the system on their own.  
 Please choose your topic from the sidebar on the right or get started with the [installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)!
-
-
-
-## Resources
-* [Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)
-* [Commands](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)
-* [Configuration](https://github.com/AlpsBTE/Plot-System/wiki/Configuration)
-* [Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)
