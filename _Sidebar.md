@@ -2,3 +2,14 @@
 * **[About The Project](https://github.com/AlpsBTE/Plot-System/wiki)**
 * **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
 * **[Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)**
+
+## Guides
+* **[How To Setup]()**
+* **[How To Create Plots]()**
+
+## Extensions
+* **[Holograms]()**
+
+## Files
+* **[config.yml]()**
+* **[commands.yml]()**
