@@ -47,12 +47,12 @@ database:
 ```
 
 If you want to create a new SQL user for the plot system or want to use an existing one, make sure it has the following permissions:
-```
+```SQL
 SELECT, INSERT, UPDATE, DELETE, CREATE
 ```
 
 or use command:
-```mysql
+```SQL
 GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem_test.* TO plotsystem@% WITH GRANT OPTION
 ```
 
