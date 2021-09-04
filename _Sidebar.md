@@ -1,4 +1,4 @@
 ## Getting Started
 * About The Project
-* Installation
-* [Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)
+* **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
+* **[Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)**
