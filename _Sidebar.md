@@ -12,7 +12,7 @@
 
 ## Files
 * **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
-* **[commands.yml]()**
+* **[commands.yml](https://github.com/AlpsBTE/Plot-System/wiki/commands.yml)**
 
 ## Troubleshooting
 
