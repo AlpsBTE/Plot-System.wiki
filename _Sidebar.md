@@ -11,7 +11,7 @@
 * **[Holograms]()**
 
 ## Files
-* **[config.yml]()**
+* **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
 * **[commands.yml]()**
 
 ## Troubleshooting
