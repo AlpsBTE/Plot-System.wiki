@@ -13,3 +13,8 @@
 ## Files
 * **[config.yml]()**
 * **[commands.yml]()**
+
+## Troubleshooting
+
+## Advanced
+* **[Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)**
