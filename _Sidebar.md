@@ -1,20 +1,20 @@
-### Getting Started
+## Getting Started
 * **[About The Project](https://github.com/AlpsBTE/Plot-System/wiki)**
 * **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
 * **[Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)**
 
-### Guides
+## Guides
 * **[How To Setup]()**
 * **[How To Create Plots]()**
 
-### Extensions
+## Extensions
 * **[Holograms]()**
 
-### Files
+## Files
 * **[config.yml]()**
 * **[commands.yml]()**
 
-### Troubleshooting
+## Troubleshooting
 
-### Advanced
+## Advanced
 * **[Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)**
