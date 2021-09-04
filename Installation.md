@@ -34,7 +34,7 @@ If any of the dependencies are missing, an error like this will appear in the co
 [00:27:58 INFO]: Disabling plugin...
 [00:27:58 INFO]: ------------------------------------------------------
 ```
-# Configurations
+## Configurations
 Next, the config must be configured!
 
 Simply enter your URL and database credentials into the config.
@@ -62,7 +62,7 @@ The database will then be automatically created with the name you entered on the
 
 It is recommended, that you go through [the configuration wiki page](https://github.com/AlpsBTE/Plot-System/wiki/Configuration) and make sure that all the other smaller settings are correct as well.
 
-# Setup Commands
+## Setup Commands
 Finally, you should be able to start the Plot System server without any issues!
 
 Join the server and enter the following commands as an operator or with the ```plotsystem.admin.pss.*``` permission.
@@ -131,3 +131,5 @@ And last but not least, set the visibility:
 ```
 /pss city setvisible <City-ID> <True/False>
 ```
+
+# Setting up the Plot System Terra Server
