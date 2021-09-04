@@ -18,8 +18,7 @@ For the Plot System to properly run however, you will first need to install the 
 
 If any of the dependencies are missing, an error like this will appear in the console:
 
-```bash
-[00:27:58 INFO]: [Plot-System] Enabling Plot-System v2.0
+```ps1
 [00:27:58 INFO]: ------------------ Plot-System V2.0 ------------------
 [00:27:58 INFO]: Starting plugin...
 [00:27:58 INFO]:
@@ -31,7 +30,6 @@ If any of the dependencies are missing, an error like this will appear in the co
 [00:27:58 INFO]:  - FastAsyncWorldEdit (FAWE)
 [00:27:58 INFO]:  - HeadDatabase
 [00:27:58 INFO]:  - VoidGen (V2.0)
-[00:27:58 INFO]: [Plot-System] Disabling Plot-System v2.0
 [00:27:58 INFO]:
 [00:27:58 INFO]: Disabling plugin...
 [00:27:58 INFO]: ------------------------------------------------------
