@@ -53,10 +53,10 @@ SELECT, INSERT, UPDATE, DELETE, CREATE
 
 or use command:
 ```SQL
-GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem_test.* TO plotsystem@% WITH GRANT OPTION
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem.* TO plotsystem@% WITH GRANT OPTION
 ```
-
-otherwise feel free to just use the root user!
+which will grant all requiered permissions to the **plotsystem** user and the database with the name **plotsystem**.\ 
+Otherwise feel free to just use an already existing user or the root user!
 
 The database will then be automatically created with the name you entered on the ```dbname``` field, if it doesn't exist already!
 
