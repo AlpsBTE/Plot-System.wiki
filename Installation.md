@@ -76,7 +76,7 @@ if you do decide to use FTP, you will have to create an FTP configuration using:
 ```
 Then set the path using:
 ```
-/pss ftp setpath
+/pss ftp setpath <FTP-ID> <Path>
 ```
 
 ### Servers
