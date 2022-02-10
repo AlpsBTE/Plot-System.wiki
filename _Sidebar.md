@@ -6,6 +6,7 @@
 ## Guides
 * **[How To Setup]()**
 * **[How To Create Plots]()**
+* **[How To Configure Short-Links]()**
 
 ## Extensions
 * **[Holograms]()**
