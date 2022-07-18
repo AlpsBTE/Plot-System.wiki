@@ -8,10 +8,13 @@
 * **[How To Create Plots]()**
 * **[How To Configure Short-Links]()**
 
+## Migration
+* **[How To Migrate To V3.0]()**
+
 ## Extensions
 * **[Holograms]()**
 
-## Files
+## Configs
 * **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
 * **[commands.yml](https://github.com/AlpsBTE/Plot-System/wiki/commands.yml)**
 
