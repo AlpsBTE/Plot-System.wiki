@@ -9,7 +9,7 @@
 * **[How To Configure Short-Links]()**
 
 ## Migration
-* **[How To Migrate To V3.0]()**
+* **[V2.0 -> V3.0]()**
 
 ## Extensions
 * **[Holograms]()**
