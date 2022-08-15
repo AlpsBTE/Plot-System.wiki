@@ -2,7 +2,7 @@
 You will need to have the following things for the Plot System to work:
 - at least 1 Terra121 / Terra++ Minecraft Server
 - 1 Vanilla Spigot Minecraft Server - this is where the Plot System will run
-- 1 MariaDB (MySQL) Database
+- 1 MariaDB or MySQL Database
 
 # Setting up the Plot System Server
 On your Vanilla Spigot server (which can also just be a regular HUB), you first of all install the latest version of the Plot System, which can be found [here](https://github.com/AlpsBTE/Plot-System/releases).
@@ -19,7 +19,7 @@ For the Plot System to properly run however, you will first need to install the 
 If any of the dependencies are missing, an error like this will appear in the console:
 
 ```ps1
-[00:27:58 INFO]: ------------------ Plot-System V2.0 ------------------
+[00:27:58 INFO]: ------------------ Plot-System V3.0 ------------------
 [00:27:58 INFO]: Starting plugin...
 [00:27:58 INFO]:
 [00:27:58 INFO]: [X] Could not load required dependencies.
@@ -79,9 +79,23 @@ Then set the path using:
 /pss ftp setpath <FTP-ID> <Path>
 ```
 
+### Build Teams
+Since v3.0 there is a Build Team table which allows to add multiple Build Teams to the Plot System. 
+To add a buildteam use the following command. The name can be your build team name, project name or whatever you want to use.
+```
+/pss buildteam add <Name>
+```
+
+Build Teams allow you to manage countries individualy by assigning reviewers. Every build team can have multiple countries and reviewers assigned.
+To add a reviewer use the following command.
+```
+/pss buildteam addreviewer <Build-Team-ID> <Player-Name>
+```
+We will assign our country(ies) to the build team after we have created them. Let's continue!
+
 ### Servers
 
-Now we finally come to the individual Terra Servers.
+Before adding our countries we come to the individual Terra Servers.
 
 Make sure each one of them has the [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin installed and is configured correctly (you can find a wiki article about that [here](https://github.com/AlpsBTE/Plot-System-Terra/wiki/Configuration)).
 
@@ -112,6 +126,11 @@ Furthermore, each Country has its own custom Head, which will be displayed in th
 To add or change the Head Database ID of that head, use this command:
 ```
 /pss country sethead <Country-ID> <Head-ID>
+```
+
+If you are using v3.0 or higher, add the created country to your build team.
+```
+/pss buildteam addcountry <Build-Team-ID> <Country-ID>
 ```
 
 ### City Projects
