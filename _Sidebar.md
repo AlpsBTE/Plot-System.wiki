@@ -8,9 +8,6 @@
 * **[How To Create Plots]()**
 * **[How To Configure Short-Links]()**
 
-## Migration
-* **[V2.0 -> V3.0]()**
-
 ## Extensions
 * **[Holograms]()**
 
