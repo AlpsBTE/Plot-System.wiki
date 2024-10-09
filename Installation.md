@@ -4,6 +4,12 @@ You will need to have the following things for the Plot System to work:
 - 1 Vanilla Spigot Minecraft Server - this is where the Plot System will run
 - 1 MariaDB or MySQL Database
 
+# Worlds Files Folder
+
+We recommend setting a **specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
+
+> **Note: This is not required for the plugin to function correctly**
+
 # Setting up the Plot System Server
 On your Vanilla Spigot server (which can also just be a regular HUB), you first of all install the latest version of the Plot System, which can be found [here](https://github.com/AlpsBTE/Plot-System/releases).
 
@@ -150,5 +156,3 @@ And last but not least, set the visibility:
 ```
 /pss city setvisible <City-ID> <True/False>
 ```
-
-# Setting up the Plot System Terra Server

@@ -1,15 +1,8 @@
 ## Getting Started
 * **[About The Project](https://github.com/AlpsBTE/Plot-System/wiki)**
 * **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
+  * **[Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)**  
 * **[Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)**
-
-## Guides
-* **[How To Setup]()**
-* **[How To Create Plots]()**
-* **[How To Configure Short-Links]()**
-
-## Extensions
-* **[Holograms]()**
 
 ## Configs
 * **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
