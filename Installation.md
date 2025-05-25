@@ -22,6 +22,8 @@ For the Plot System to properly run, however, you will first need to install the
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
 * [LangLibs](https://mvn.alps-bte.com/#browse/browse:lang-libs)
+* [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
+* [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
 
 If any of the dependencies are missing, an error like this will appear in the console:
 
