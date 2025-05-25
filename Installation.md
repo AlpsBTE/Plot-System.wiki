@@ -1,7 +1,7 @@
 # Before we begin - Requirements
 You will need to have the following things for the Plot System to work:
-- at least 1 Terra121 / Terra++ Minecraft Server
-- 1 Vanilla Spigot Minecraft Server - this is where the Plot System will run
+- at least 1 Terra Paper Minecraft Server
+- 1 Paper Minecraft Server - this is where the Plot System will run
 - 1 MariaDB or MySQL Database
 
 # Worlds Files Folder
@@ -11,16 +11,17 @@ We recommend setting a **specific world folder** to better organize your server'
 > **Note: This is not required for the plugin to function correctly**
 
 # Setting up the Plot System Server
-On your Vanilla Spigot server (which can also just be a regular HUB), you first of all install the latest version of the Plot System, which can be found [here](https://github.com/AlpsBTE/Plot-System/releases).
+On your Vanilla Paper server (which can also just be a regular HUB), you firstly install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
 
-For the Plot System to properly run however, you will first need to install the following dependencies first by downloading and moving them into the plugins folder:
+For the Plot System to properly run, however, you will first need to install the following dependencies first by downloading and moving them into the plugins folder:
 
 * [Multiverse-Core (>V2.5.0)](https://dev.bukkit.org/projects/multiverse-core/files/2428161)
 * [WorldEdit (>V6.1.9)](https://dev.bukkit.org/projects/worldedit/files/2597538)
-* [World Guard (V6.2.2)](https://dev.bukkit.org/projects/worldguard/files/2610618)
-* [FastAsyncWorldEdit](https://ci.athion.net/job/FastAsyncWorldEdit/lastSuccessfulBuild/artifact/target/FastAsyncWorldEdit-bukkit-21.03.26-b67f782-1287-22.3.10.jar)
+* [World Guard](https://dev.bukkit.org/projects/worldguard/files/2610618)
+* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
+* [LangLibs](https://mvn.alps-bte.com/#browse/browse:lang-libs)
 
 If any of the dependencies are missing, an error like this will appear in the console:
 
