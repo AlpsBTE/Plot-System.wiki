@@ -15,9 +15,9 @@ On your Vanilla Paper server (which can also just be a regular HUB), you firstly
 
 For the Plot System to properly run, however, you will first need to install the following dependencies first by downloading and moving them into the plugins folder:
 
-* [Multiverse-Core (>V2.5.0)](https://dev.bukkit.org/projects/multiverse-core/files/2428161)
-* [WorldEdit (>V6.1.9)](https://dev.bukkit.org/projects/worldedit/files/2597538)
-* [World Guard](https://dev.bukkit.org/projects/worldguard/files/2610618)
+* [Multiverse-Core (>V2.5.0)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
+* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
+* [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
