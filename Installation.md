@@ -15,7 +15,7 @@ On your Vanilla Paper server (which can also just be a regular HUB), you firstly
 
 For the Plot System to properly run, however, you will first need to install the following dependencies first by downloading and moving them into the plugins folder:
 
-* [Multiverse-Core (>V2.5.0)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
+* [Multiverse-Core (V4)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
@@ -24,6 +24,7 @@ For the Plot System to properly run, however, you will first need to install the
 * [LangLibs](https://mvn.alps-bte.com/#browse/browse:lang-libs)
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
+* [WorldGuardExtraFlags (FAWE)](https://github.com/Zoriot/WorldGuardExtraFlags/releases/tag/v4.2.6-FAWE-FORK) - OPTIONAL - Required so WE cannot be used outside the Plot. FAWE region-restrictions needs to be false. 
 
 If any of the dependencies are missing, an error like this will appear in the console:
 
