@@ -61,6 +61,15 @@ Simply fill out the database credentials for your MySQL or MariaDB language data
 > [!TIP]
 > Optionally restart to see if LangLibs can successfully connect to the provided database.
 
+## World Edit Region Protection
+Currently we use [FAWE World Guard  Integration](https://intellectualsites.gitbook.io/fastasyncworldedit/customization/permissions#worldguard) - for it to work correctly, the players (visitors) need the permissions:
+```yml
+fawe.worldguard
+fawe.permpack.basic
+```
+You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes. You can also use single worldedit perms. 
+FAWE ``region-restrictions`` needs to be ``true``. 
+
 ## Installing the PlotSystem
 Now you can install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
 
@@ -213,12 +222,3 @@ api:
 ```
 
 Else configure the same database credentials as you did for the main Plot System plugin.
-
-## World Edit Region Protection
-Currently we use [FAWE World Guard  Integration](https://intellectualsites.gitbook.io/fastasyncworldedit/customization/permissions#worldguard) - for it to work correctly, the players (visitors) need the permissions:
-```yml
-fawe.worldguard
-fawe.permpack.basic
-```
-You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes. You can also use single worldedit perms. 
-FAWE ``region-restrictions`` needs to be ``true``. 
