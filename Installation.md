@@ -1,35 +1,41 @@
 # Before we begin - Requirements
 You will need to have the following things for the Plot System to work:
 - at least 1 Terra Paper Minecraft Server
-- 1 Paper Minecraft Server - this is where the Plot System will run
-- 1 MariaDB or MySQL Database
+- 1 separate Paper Minecraft Server - this is where the Plot System will run
+- at least 1, ideally 2 MariaDB or MySQL Databases - One for the Plot System itself, and one for LangLibs
 
-# Worlds Files Folder
+# Setting up the Plot System Server
+We will firstly set up the server, where the main Plot System plugin will run.
+This will be the place where your users will build the plots.
+This server should be running vanilla [Paper](https://papermc.io/downloads/paper) with the version 1.21.4.
+
+> [!WARNING]  
+> The Plot System server can also just be a regular Hub but should not be a Terra server!
+
+## Worlds Files Folder
 
 We recommend setting a **specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
 
-> **Note: This is not required for the plugin to function correctly**
+> [!NOTE]
+> This is not required for the plugin to function correctly
 
-# Setting up the Plot System Server
-On your Vanilla Paper server (which can also just be a regular HUB), you firstly install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
-
-For the Plot System to properly run, however, you will first need to install the following dependencies first by downloading and moving them into the plugins folder:
-
+## Installing Dependencies
+On your Plot System server, you will first need to install the following dependencies by downloading and moving them into the plugins folder:
 * [Multiverse-Core (V4)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
-* [LangLibs](https://mvn.alps-bte.com/#browse/browse:lang-libs)
+* [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
 * [WorldGuardExtraFlags (FAWE)](https://github.com/Zoriot/WorldGuardExtraFlags/releases/tag/v4.2.6-FAWE-FORK) - OPTIONAL - Required so WE cannot be used outside the Plot. FAWE region-restrictions needs to be false. 
 
-If any of the dependencies are missing, an error like this will appear in the console:
+If any of the required dependencies are missing, an error like this will appear in the console:
 
 ```ps1
-[00:27:58 INFO]: ------------------ Plot-System V3.0 ------------------
+[00:27:58 INFO]: ------------------ Plot-System V5.0 ------------------
 [00:27:58 INFO]: Starting plugin...
 [00:27:58 INFO]:
 [00:27:58 INFO]: [X] Could not load required dependencies.
@@ -44,8 +50,23 @@ If any of the dependencies are missing, an error like this will appear in the co
 [00:27:58 INFO]: Disabling plugin...
 [00:27:58 INFO]: ------------------------------------------------------
 ```
-## Configurations
-Next, the config must be configured!
+
+## Configuring LangLibs
+
+For the Plot System to properly run, you will need to set up LangLibs, a localisation plugin, first.
+
+Run your server for the first time, which should create a LangLibs folder within your plugins directory with a config.yml File.
+
+Simply fill out the database credentials for your MySQL or MariaDB language database.
+
+> [!TIP]
+> Optionally restart to see if LangLibs can successfully connect to the provided database.
+
+## Installing the PlotSystem
+Now you can install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
+
+## Configuring the PlotSystem
+Next, the config must be configured.
 
 Simply enter your URL and database credentials into the config.
 ```yml
@@ -56,7 +77,7 @@ database:
   password: minecraft
 ```
 
-If you want to create a new SQL user for the plot system or want to use an existing one, make sure it has the following permissions:
+If you want to create a new SQL user for the Plot System or want to use an existing one, make sure it has the following permissions:
 ```SQL
 SELECT, INSERT, UPDATE, DELETE, CREATE
 ```
@@ -65,98 +86,131 @@ or use command:
 ```SQL
 GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem.* TO plotsystem@% WITH GRANT OPTION
 ```
-which will grant all requiered permissions to the **plotsystem** user and the database with the name **plotsystem**.</br>
-Otherwise feel free to just use an already existing user or the root user!
+which will grant all requiered permissions to the **plotsystem** user and the database with the name `plotsystem`.</br>
+Otherwise feel free to just use an already existing user!
 
-The database will then be automatically created with the name you entered on the ```dbname``` field, if it doesn't exist already!
+The database will then be automatically created with the name you entered on the `dbname` field, if it doesn't exist already!
 
-It is recommended, that you go through [the configuration wiki page](https://github.com/AlpsBTE/Plot-System/wiki/Configuration) and make sure that all the other smaller settings are correct as well.
+
+> [!TIP]
+> It is recommended, that you go through [the configuration wiki page](https://github.com/AlpsBTE/Plot-System/wiki/Configuration) and make sure that all the other smaller settings are correct as well.
 
 ## Setup Commands
 Finally, you should be able to start the Plot System server without any issues!
 
-Join the server and enter the following commands as an operator or with the ```plotsystem.admin.pss.*``` permission.
-
-### FTP Configurations
-You can either use FTP/SFTP to communicate between your Terra and your Plot server or not use FTP Configurations, in which case it will just place the schematics directly into the given directory locally, where you can then transfer them with the use of symbolic links or your own method (ideal if both servers are on the same VPS).
-
-if you do decide to use FTP, you will have to create an FTP configuration using:
-```
-/pss ftp add <Address> <Port> <Username> <Password>
-```
-Then set the path using:
-```
-/pss ftp setpath <FTP-ID> <Path>
-```
+Join the server and enter the following commands as an operator or with the `plotsystem.admin.pss.*` permission.
 
 ### Build Teams
-Since v3.0 there is a Build Team table which allows to add multiple Build Teams to the Plot System. 
-To add a buildteam use the following command. The name can be your build team name, project name or whatever you want to use.
+Since v3.0 there is a Build Team table which allows multiple Build Teams to share a single Plot System instance. 
+
+To see all relevant commands, enter `/pss buildteam`
+ 
+To add a Build Team use the following command. The name can be your Build Team name, project name or whatever you want to use.
 ```
 /pss buildteam add <Name>
 ```
 
-Build Teams allow you to manage countries individualy by assigning reviewers. Every build team can have multiple countries and reviewers assigned.
+> [!NOTE]
+> This name is merely an internal identifier, which you will need to reference later when adding city projects. 
+> It should therefore contain no spaces or special characters.
+> This name won't be shown to the end user.
+
+> [!IMPORTANT]
+> At least one Build Team always needs to be configured!
+
+Build Teams allow you to manage city projects individualy by assigning reviewers. Every build team can have multiple city projects and reviewers assigned.
 To add a reviewer use the following command.
 ```
-/pss buildteam addreviewer <Build-Team-ID> <Player-Name>
+/pss buildteam addreviewer <BuildTeam-ID> <Player-Name>
 ```
-We will assign our country(ies) to the build team after we have created them. Let's continue!
+> [!NOTE]
+> The player does not need to be online but has to have been on the sever at least once.
+
+We will assign the city projects to the build team when creating the city projects themselves. Let's continue!
 
 ### Servers
 
-Before adding our countries we come to the individual Terra Servers.
+Next we need to configure the underlying Terra Servers.
+These are the servers where we will later set up the PlotSystem-Terra on.
 
-Make sure each one of them has the [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin installed and is configured correctly (you can find a wiki article about that [here](https://github.com/AlpsBTE/Plot-System-Terra/wiki/Configuration)).
+Here we only need to configure the name of each server and the corresponding build team.
+This name will later be needed for the PlotSystem-Terra to know, which plots will have to be pasted on which server.
 
 For each Terra server that you use, enter the following command: 
 ```
-/pss server add <Name>
+/pss server add <Name> <BuildTeam-ID>
 ```
-The field ```name``` should be the same as configured on the Terra server. 
-We recommend to use the same names as the ones in the Bungeecord config for simplicity.
+We recommend to use the same names as the ones in the Bungeecord config for simplicity and maintainability.
 
-If you are using FTP, you also have to add your FTP Configuration to the server with the following command:
-```
-/pss server setftp <Server-ID> <FTP-ID/None>
-```
-To get the Server ID of a previously created Server, enter ```/pss server list```, likewise use ```/pss ftp list``` to get the FTP IDs!
-
-### Country
+### Countries
 Regardless if you are hosting a range of Countries or Canton/States/Regions, you should create a separate "Country" entry for each one of them.
-
-You need to have at least one Country set up, to create City Projects in it.
 
 To create a country enter the following: 
 ```
-/pss country add <Server-ID> <Name>
+/pss country add <Code> <Continent> <Material> <CustomModelData?>
 ```
+The code should be a [ISO 3166-1 Alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1) 2 letter code like "AT", "CH" or "LI" for Austria, Switzerland and Liechtenstein respectively
 
-Furthermore, each Country has its own custom Head, which will be displayed in the Companion UI.
-To add or change the Head Database ID of that head, use this command:
-```
-/pss country sethead <Country-ID> <Head-ID>
-```
+For the continent, you need to provide one of the following values
+- `EU` for Europe
+- `AS` for Asia
+- `AF` for Africa
+- `OC` for Oceania
+- `SA` for South America
+- `NA` for North America
 
-If you are using v3.0 or higher, add the created country to your build team.
-```
-/pss buildteam addcountry <Build-Team-ID> <Country-ID>
-```
+The material is the item (e.g. NETHER_STAR) that will be displayed for this country in the companion menu.
+If you want to use a HeadDatabase head instead of a simple material, you will need to set this to `head(<ID>)`.
+For a head with the Liechtenstein flag for example, you would use `head(26174)`
+
+Additionally, you also may define an optional custom model data integer or string. This is useful for when you are using custom resource packs.
+
+> [!IMPORTANT]
+> You need to have at least one Country set up, to create City Projects in it.
 
 ### City Projects
 City Projects are the individual Cities/Towns/Places, that you want to create Plots for.
 
 Create them like the following:
 ```
-/pss city add <Country-ID> <Name>
+/pss city add <CityProject-Name> <Country-Code> <Server-Name> <BuildTeam-ID>
 ```
 
-Set the description:
+> [!NOTE]
+> The CityProject-Name is merely an internal identifier. 
+> It should therefore contain no spaces or special characters.
+> This name won't be shown to the end user.
+
+> [!IMPORTANT]
+> You need to have at least one City Project configured, to create Plots.
+
+# Setting up the Terra servers
+Last but not least, you will need to hook up your Terra Server(s) to the Plot System.
+For this we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin on each Terra server.
+
+Restart the Terra server to generate the Plot System Terra config file.
+
+## Configure Server name
+Most importantly, you will need to configure the server name.
+```yaml
+server-name: ALPS-2
 ```
-/pss city setdescription <City-ID> <Description>
+> [!IMPORTANT]
+> These are the values which you have configured earlier when setting up the "Servers" with the PSS command! They must be same as configured.
+
+## Communication with the Plot System
+Depending on if you want the terra server to directly connect to the database or use a separate API instead, specify your data mode:
+```yaml
+# The data mode in which the plugin should run. Possible values: DATABASE, API
+data-mode: DATABASE
 ```
 
-And last but not least, set the visibility:
+If you chose API, configure the following:
+```yaml
+api:
+  api-url: plot.yourdomain.com
+  port: 8080
+  api-key: ffffffff-ffff-ffff-ffff-ffffffffffff
 ```
-/pss city setvisible <City-ID> <True/False>
-```
+
+Else configure the same database credentials as you did for the main Plot System plugin.
