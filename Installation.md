@@ -14,7 +14,7 @@ This server should be running vanilla [Paper](https://papermc.io/downloads/paper
 
 ## Worlds Files Folder
 
-We recommend setting a **specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
+We recommend setting a *44*specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
 
 > [!NOTE]
 > This is not required for the plugin to function correctly
@@ -30,7 +30,6 @@ On your Plot System server, you will first need to install the following depende
 * [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
-* [WorldGuardExtraFlags (FAWE)](https://github.com/Zoriot/WorldGuardExtraFlags/releases/tag/v4.2.6-FAWE-FORK) - OPTIONAL - Required so WE cannot be used outside the Plot. FAWE region-restrictions needs to be false. 
 
 If any of the required dependencies are missing, an error like this will appear in the console:
 
@@ -214,3 +213,12 @@ api:
 ```
 
 Else configure the same database credentials as you did for the main Plot System plugin.
+
+## World Edit Region Protection
+Currently we use [FAWE World Guard  Integration](https://intellectualsites.gitbook.io/fastasyncworldedit/customization/permissions#worldguard) - for it to work correctly, the players (visitors) need the permissions:
+```yml
+fawe.worldguard
+fawe.permpack.basic
+```
+You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes. You can also use single worldedit perms. 
+FAWE ``region-restrictions`` needs to be ``true``. 
