@@ -30,6 +30,7 @@ On your Plot System server, you will first need to install the following depende
 * [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
+* [LangUI](https://github.com/Cinnazeyy/LangLibs/releases) - Recommended so you can switch languages via /language & plot-system companion button
 
 If any of the required dependencies are missing, an error like this will appear in the console:
 
@@ -194,11 +195,15 @@ Create them like the following:
 
 # Setting up the Terra servers
 Last but not least, you will need to hook up your Terra Server(s) to the Plot System.
-For this we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin on each Terra server.
+For this, we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin and (LangLibs)[https://github.com/Cinnazeyy/LangLibs/releases] on each Terra server.
 
-Restart the Terra server to generate the Plot System Terra config file.
+Restart the Terra server to generate the Plot System Terra & LangLibs config files.
 
-## Configure Server name
+### Configuration
+
+You have to [configure LangLibs](https://github.com/AlpsBTE/Plot-System/wiki/Installation#configuring-langlibs), lthe same way as Plot-System.
+
+## Server name
 Most importantly, you will need to configure the server name.
 ```yaml
 server-name: ALPS-2
