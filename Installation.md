@@ -35,20 +35,8 @@ On your Plot System server, you will first need to install the following depende
 If any of the required dependencies are missing, an error like this will appear in the console:
 
 ```ps1
-[00:27:58 INFO]: ------------------ Plot-System V5.0 ------------------
-[00:27:58 INFO]: Starting plugin...
-[00:27:58 INFO]:
-[00:27:58 INFO]: [X] Could not load required dependencies.
-[00:27:58 INFO]: Missing Dependencies:
-[00:27:58 INFO]:  - Multiverse-Core (V2.5.0)
-[00:27:58 INFO]:  - WorldEdit (V6.1.9)
-[00:27:58 INFO]:  - WorldGuard (V6.2.2)
-[00:27:58 INFO]:  - FastAsyncWorldEdit (FAWE)
-[00:27:58 INFO]:  - HeadDatabase
-[00:27:58 INFO]:  - VoidGen (V2.0)
-[00:27:58 INFO]:
-[00:27:58 INFO]: Disabling plugin...
-[00:27:58 INFO]: ------------------------------------------------------
+[12:58:17] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/PlotSystem-5.0.0.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Multiverse-Core, DecentHolograms]. Please download and install these plugins to run 'Plot-System'.
 ```
 
 ## Configuring LangLibs
