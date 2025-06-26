@@ -14,7 +14,7 @@ This server should be running vanilla [Paper](https://papermc.io/downloads/paper
 
 ## Worlds Files Folder
 
-We recommend setting a *44*specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
+We recommend setting a **specific world folder** to better organize your server's worlds. This practice helps manage multiple worlds more effectively and keeps your server directory tidy. You can follow the guide here: [Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)
 
 > [!NOTE]
 > This is not required for the plugin to function correctly
@@ -195,6 +195,8 @@ Create them like the following:
 
 # Setting up the Terra servers
 Last but not least, you will need to hook up your Terra Server(s) to the Plot System.
+FAWE is required on the Terra server. 
+
 For this, we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin and (LangLibs)[https://github.com/Cinnazeyy/LangLibs/releases] on each Terra server.
 
 Restart the Terra server to generate the Plot System Terra & LangLibs config files.
