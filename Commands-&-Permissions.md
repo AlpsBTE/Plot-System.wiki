@@ -5,10 +5,10 @@ Each command has an individual permission depending on its name. For example, th
 ## General Commands
 Commands which can be given to all players.
 
-* `/spawn` - Teleport to the spawn point.
 * `/companion` - Open the Companion menu (Display all city projects, manage your ongoing projects and more...).
 * `/plots`, `/plots <Player>` - Shows all plots of the given player.
 * `/tpll <lat> <lon>` - Teleport to a specific RL coordinate.
+* `/tutorial` - Opens the tutorial menu.
 
 ## Plot Commands
 Commands which can be given to all players.
