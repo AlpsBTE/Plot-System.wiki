@@ -14,3 +14,7 @@
 
 ## Advanced
 * **[Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)**
+
+## Upgrading
+
+* **[Upgrading from v4.x to v5.x](Upgrade-from-v4-to-v5.md)**
