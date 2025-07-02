@@ -26,7 +26,8 @@ Then run the `/migrateplots` command in-game.
 
 You can use the `/generatecitylang` command to migrate your city names, it will generate a ``languageSection.txt`` file, where you can just copy it in the default language (en_GB).
 You have to add all the country names manually, as we don't have a list of all country names / mappings.
-When it shaowing ``undefined`` in the companion menue, you know you forgot the transdlation for that. 
+When its showing ``undefined`` in the companion menue, you know you forgot the transdlation for that. 
+You can look that up in the [Translation](Translation) section of the wiki too.
 
 ## Remove migration stuff
 After you migrated your plots, you can remove the migration plugin and the migration tool.
