@@ -9,6 +9,7 @@ Commands which can be given to all players.
 * `/plots`, `/plots <Player>` - Shows all plots of the given player.
 * `/tpll <lat> <lon>` - Teleport to a specific RL coordinate.
 * `/tutorial` - Opens the tutorial menu.
+* `/cancelchat` - Cancels the chat input.
 
 ## Plot Commands
 Commands which can be given to all players.
