@@ -2,6 +2,10 @@ A list of all commands and their functions.
 
 Each command has an individual permission depending on its name. For example, the command **/plot tp** requires the permission `plotsystem.plot.tp`.
 
+> [!Note]
+> For commands listed here with `.*` you will also additionally need to add the part before the '*' as a separate permission note, unless you use the sponge permission style.
+> For example `plotsystem.admin.pss.buildteam.*` would additonally also need `plotsystem.admin.pss.buildteam`
+
 ## General Commands
 Commands which can be given to all players.
 
