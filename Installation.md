@@ -24,7 +24,6 @@ On your Plot System server, you will first need to install the following depende
 * [Multiverse-Core (V4)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
-* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
 * [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
