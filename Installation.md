@@ -25,7 +25,7 @@ On your Plot System server, you will first need to install the following depende
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
 * [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
-* [VoidGen (V2.0)](https://www.spigotmc.org/resources/voidgen.25391/)
+* [VoidGen](https://github.com/NicoNekoDev/VoidGen/releases)
 * [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
