@@ -30,6 +30,7 @@ On your Plot System server, you will first need to install the following depende
 * [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
 * [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
 * [LangUI](https://github.com/Cinnazeyy/LangLibs/releases) - Recommended so you can switch languages via /language & plot-system companion button
+* [FreedomChat](https://modrinth.com/plugin/freedomchat/versions) - Needed for the msg inputs
 
 If any of the required dependencies are missing, an error like this will appear in the console:
 
@@ -37,6 +38,10 @@ If any of the required dependencies are missing, an error like this will appear 
 [12:58:17] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/PlotSystem-5.0.0.jar' in 'plugins/.paper-remapped'
 org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Multiverse-Core, DecentHolograms]. Please download and install these plugins to run 'Plot-System'.
 ```
+
+## Message Input
+
+Currently we use Chat Message Input's for the Tutorial Calculating Height stage and for inputting the review text feedback (for that it's optional because you can also do it via /editfeedback). For that to work, player messages need to reach the backend/paper server. For that to work you need to install FreedomChat (or a simular plugin), also you have to set ``enforce-secure-profile`` in ``server.properties`` to false. Otherwise there may be issues.
 
 ## Configuring LangLibs
 
