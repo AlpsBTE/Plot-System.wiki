@@ -41,7 +41,8 @@ org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins
 
 ## Message Input
 
-Currently we use Chat Message Input's for the Tutorial Calculating Height stage and for inputting the review text feedback (for that it's optional because you can also do it via /editfeedback). For that to work, player messages need to reach the backend/paper server. For that to work you need to install FreedomChat (or a simular plugin), also you have to set ``enforce-secure-profile`` in ``server.properties`` to false. Otherwise there may be issues.
+Currently we use Chat Message Input's for the Tutorial Calculating Height stage and for inputting the review text feedback (for that it's optional because you can also do it via /editfeedback). For that to work, player messages need to reach the backend/paper server. So be sure you proxy global chat plugin allow that.
+For message input's to work you may need to install FreedomChat (or a simular plugin), also you have to set ``enforce-secure-profile`` in ``server.properties`` to false. Otherwise there may be issues.
 
 ## Configuring LangLibs
 
