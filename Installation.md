@@ -7,7 +7,7 @@ You will need to have the following things for the Plot System to work:
 # Setting up the Plot System Server
 We will firstly set up the server, where the main Plot System plugin will run.
 This will be the place where your users will build the plots.
-This server should be running vanilla [Paper](https://papermc.io/downloads/paper) with the version 1.21.4.
+This server should be running vanilla [Paper](https://papermc.io/downloads/paper).
 
 > [!WARNING]  
 > The Plot System server can also just be a regular Hub but should not be a Terra server!
