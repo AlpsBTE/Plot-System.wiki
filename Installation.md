@@ -196,13 +196,11 @@ Create them like the following:
 Last but not least, you will need to hook up your Terra Server(s) to the Plot System.
 FAWE is required on the Terra server. 
 
-For this, we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin and (LangLibs)[https://github.com/Cinnazeyy/LangLibs/releases] on each Terra server.
+For this, we need to install the separate [Plot System Terra](https://github.com/AlpsBTE/Plot-System-Terra/releases) plugin on each Terra server.
 
-Restart the Terra server to generate the Plot System Terra & LangLibs config files.
+Restart the Terra server to generate the Plot System Terra config files.
 
 ### Configuration
-
-You have to [configure LangLibs](https://github.com/AlpsBTE/Plot-System/wiki/Installation#configuring-langlibs), lthe same way as Plot-System.
 
 ## Server name
 Most importantly, you will need to configure the server name.
