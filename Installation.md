@@ -61,7 +61,7 @@ Currently we use [FAWE World Guard  Integration](https://intellectualsites.gitbo
 fawe.worldguard
 fawe.permpack.basic
 ```
-You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes. You can also use single worldedit perms. 
+You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes (``worldedit.clipboard.download`` + ``worldedit.schematic.share``). You can also use single worldedit perms. 
 FAWE ``region-restrictions`` needs to be ``true``. 
 
 > [!NOTE]
