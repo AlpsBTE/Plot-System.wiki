@@ -21,14 +21,14 @@ We recommend setting a **specific world folder** to better organize your server'
 
 ## Installing Dependencies
 On your Plot System server, you will first need to install the following dependencies by downloading and moving them into the plugins folder:
-* [Multiverse-Core (V4)](https://modrinth.com/plugin/multiverse-core/versions?c=release&g=1.21.4&l=paper)
-* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?g=1.21.4&l=paper)
-* [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&g=1.21.4&l=paper)
+* [Multiverse-Core](https://modrinth.com/plugin/multiverse-core/versions?c=release&l=paper)
+* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?l=paper)
+* [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
 * [VoidGen](https://github.com/NicoNekoDev/VoidGen/releases)
 * [LangLibs](https://github.com/Cinnazeyy/LangLibs/releases)
-* [FancyNpc (V2.4.1)](https://modrinth.com/plugin/fancynpcs/version/2.4.1)
-* [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?g=1.21.4&l=paper)
+* [FancyNpc](https://modrinth.com/plugin/fancynpcs/versions?c=release&l=paper)
+* [DecentHolograms](https://modrinth.com/plugin/decentholograms/versions?l=paper)
 * [LangUI](https://github.com/Cinnazeyy/LangLibs/releases) - Recommended so you can switch languages via /language & plot-system companion button
 * [FreedomChat](https://modrinth.com/plugin/freedomchat/versions) - Needed for the msg inputs
 
