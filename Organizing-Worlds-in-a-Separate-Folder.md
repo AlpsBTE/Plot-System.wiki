@@ -6,10 +6,10 @@ Paper offers a feature that allows server administrators to change the directory
 
 ```yaml
 settings:
-  world-container: plots
+  world-container: worlds
 ```
 
-By specifying a custom directory (e.g., plots), you can organize your worlds more effectively, especially when dealing with a large number of worlds.
+By specifying a custom directory (e.g., worlds), you can organize your worlds more effectively, especially when dealing with many worlds.
 
 ## Step-by-Step Migration Guide
 
