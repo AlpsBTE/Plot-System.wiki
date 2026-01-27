@@ -71,7 +71,7 @@ FAWE ``region-restrictions`` needs to be ``true``.
 
 
 ## Installing the PlotSystem
-Now you can install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
+Now you can install the latest version of the Plot System, which can be found [here](https://github.com/AlpsBTE/Plot-System/releases/latest).
 
 ## Configuring the PlotSystem
 Next, the config must be configured.
