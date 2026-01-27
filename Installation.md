@@ -64,6 +64,12 @@ fawe.permpack.basic
 You may allow the permpack only on the plot server in plot worlds (via context) & also disable some of the permission nodes. You can also use single worldedit perms. 
 FAWE ``region-restrictions`` needs to be ``true``. 
 
+> [!NOTE]
+> This is not required for the plugin to function correctly
+> From Time to time we have the issue that people cannot change block with world edit. We have not identified a pattern or where the issue is. 
+> As a alternative you can use [WGEF](https://github.com/Zoriot/WorldGuardExtraFlags/releases).
+
+
 ## Installing the PlotSystem
 Now you can install the latest version of the Plot System, which can be found [here](https://jenkins.alps-bte.com/job/PlotSystem/lastStableBuild/) - we will switch to GitHub Releases again after the [ongoing database rework](https://github.com/AlpsBTE/Plot-System/pull/148).
 
