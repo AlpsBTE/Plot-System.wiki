@@ -119,9 +119,9 @@ To add a Build Team use the following command. The name can be your Build Team n
 ```
 
 > [!NOTE]
-> This name is merely an internal identifier, which you will need to reference later when adding city projects. 
-> It should therefore contain no spaces or special characters.
+> This name is merely an internal identifier. It should therefore contain no spaces or special characters.
 > This name won't be shown to the end user.
+> <BuildTeam-ID is a auto generated id, starting with 1, find your id with ``/pss buildteam list``
 
 > [!IMPORTANT]
 > At least one Build Team always needs to be configured!
