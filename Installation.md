@@ -97,7 +97,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem.* TO plotsystem@% WIT
 which will grant all requiered permissions to the **plotsystem** user and the database with the name `plotsystem`.</br>
 Otherwise feel free to just use an already existing user!
 
-The database will then be automatically created with the name you entered on the `dbname` field, if it doesn't exist already!
+The database will then be automatically created with the name you entered on the `name` field, if it doesn't exist already!
 
 
 > [!TIP]
