@@ -192,6 +192,25 @@ Create them like the following:
 > [!IMPORTANT]
 > You need to have at least one City Project configured, to create Plots.
 
+### Toggle Review Criterias
+
+You most likely want some toggle criterias too. You can add them via ``/pss buildteam commands (criteria, assigncriteria, removecriteria)``  
+You can manage the criterias via ``/pss review``
+
+To get all default criterias you can also use this sql statement, the second argument is your build team id:
+
+```sql
+INSERT INTO build_team_uses_toggle_criteria (criteria_name, build_team_id) VALUES
+('built_on_outlines', 1),
+('correct_amount_windows_doors', 1),
+('correct_facade_colour', 1),
+('correct_height', 1),
+('correct_roof_colour', 1),
+('correct_roof_shape', 1),
+('correct_window_type', 1),
+('windows_blacked_out', 1);
+```
+
 # Setting up the Terra servers
 Last but not least, you will need to hook up your Terra Server(s) to the Plot System.
 FAWE is required on the Terra server. 
