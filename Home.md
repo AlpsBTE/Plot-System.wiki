@@ -7,6 +7,8 @@ The plot system gives every player the opportunity to participate in the project
 This Documentation is meant to help server admins set up the system on their own.  
 Please choose your topic from the sidebar on the right or get started with the [installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)!
 
+It is currently mainly used as a system for new players to join. People receive detailed feedback.
+
 ## Build the Earth Teams currently using our system:
 - [Germany](https://bte-germany.de/)
 - [Taiwan](https://buildtheearth.net/teams/tw)
