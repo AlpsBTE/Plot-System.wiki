@@ -1,6 +1,6 @@
 # Before we begin - Requirements
 You will need to have the following things for the Plot System to work:
-- at least 1 Terra Paper Minecraft Server
+- at least 1 Paper T+- Minecraft Server
 - 1 separate Paper Minecraft Server - this is where the Plot System will run
 - at least 1, ideally 2 MariaDB or MySQL Databases - One for the Plot System itself, and one for LangLibs
 
@@ -22,6 +22,7 @@ We recommend setting a **specific world folder** to better organize your server'
 ## Installing Dependencies
 On your Plot System server, you will first need to install the following dependencies by downloading and moving them into the plugins folder:
 * [Multiverse-Core](https://modrinth.com/plugin/multiverse-core/versions?c=release&l=paper)
+  * [Multiverse-Inventories](https://modrinth.com/plugin/multiverse-inventories/versions?c=release&l=paper) - Recommended so the lobby world and plots have a diffrent inventory
 * [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit/versions?l=paper)
 * [World Guard](https://modrinth.com/plugin/worldguard/versions?c=release&l=paper)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/)
