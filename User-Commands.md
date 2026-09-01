@@ -1,4 +1,4 @@
-# User & Visitor Commands
+# User Commands
 
 Commands available to regular players and visitors.
 
