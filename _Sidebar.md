@@ -2,7 +2,9 @@
 * **[About The Project](https://github.com/AlpsBTE/Plot-System/wiki)**
 * **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
   * **[Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)**  
-* **[Commands & Permissions](https://github.com/AlpsBTE/Plot-System/wiki/Commands-&-Permissions)**
+
+## Commands & Permissions
+* **[Setup & Maintenance Commands](Setup-&-Maintenance-Commands)**
 
 ## Configs
 * **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
