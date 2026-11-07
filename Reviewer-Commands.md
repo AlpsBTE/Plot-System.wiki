@@ -22,6 +22,7 @@ Individual reviewer commands generally use permissions based on their command na
 | `/undoreview <ID>`          | Reverts the review of the specified plot.                                                                                   |
 | `/editfeedback <ID> <Text>` | Updates the feedback of the specified plot.                                                                                 |
 | `/editplot`                 | Enables or disables reviewer build permissions on a plot.                                                                   |
+| `/setdifficulty <ID> <Difficulty>` | Changes a plot's difficulty (`easy`, `medium`, or `hard`). Can also be used as `/setdifficulty <Difficulty>` while standing on a plot. |
 
 `/plot next` (alias `/p next`) requires `plotsystem.plot.next` and that the player is assigned as a reviewer.
 
