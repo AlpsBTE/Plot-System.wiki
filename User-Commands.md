@@ -56,17 +56,18 @@ Commands used to interact with plots.
 
 > **Wildcard permission:** `plotsystem.plot.*`
 
-| Command | Alias | Description |
-| --- | --- | --- |
-| `/plot help` | — | Lists all available plot commands. |
-| `/plot links` | — | Shows the links associated with the plot you are currently standing on. |
-| `/plot teleport <ID>` | `/plot tp <ID>` | Teleports you to the specified plot. |
-| `/plot submit` | `/plot submit <ID>` | Submits an unfinished plot for review. |
-| `/plot abandon` | `/plot abandon <ID>` | Abandons an unfinished plot. |
-| `/plot feedback` | `/plot feedback <ID>` | Shows review information for a plot, including points, feedback, and reviewer. |
-| `/plot invite <Accept/Deny>` | — | Accepts or denies an incoming plot invitation. |
-| `/plot undosubmit` | `/plot undoSubmit <ID>` | Cancels the submission of a plot that has not yet been reviewed. |
-| `/plot members` | — | Opens the plot member management menu. |
+| Command                      | Alias                   | Description                                                                    |
+|------------------------------|-------------------------|--------------------------------------------------------------------------------|
+| `/plot help`                 | —                       | Lists all available plot commands.                                             |
+| `/plot links`                | —                       | Shows the links associated with the plot you are currently standing on.        |
+| `/plot teleport <ID>`        | `/plot tp <ID>`         | Teleports you to the specified plot.                                           |
+| `/plot next`                 | `/p next`               | Teleports reviewers to the next open plot in the review book.                  |
+| `/plot submit`               | `/plot submit <ID>`     | Submits an unfinished plot for review.                                         |
+| `/plot abandon`              | `/plot abandon <ID>`    | Abandons an unfinished plot.                                                   |
+| `/plot feedback`             | `/plot feedback <ID>`   | Shows review information for a plot, including points, feedback, and reviewer. |
+| `/plot invite <Accept/Deny>` | —                       | Accepts or denies an incoming plot invitation.                                 |
+| `/plot undosubmit`           | `/plot undoSubmit <ID>` | Cancels the submission of a plot that has not yet been reviewed.               |
+| `/plot members`              | —                       | Opens the plot member management menu.                                         |
 
 ---
 
