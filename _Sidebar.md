@@ -23,6 +23,10 @@
 ## Advanced
 * **[Database Structure](Database-Structure)**
 * **[API & Integrations](API-and-Integrations)**
+* **[Libraries & APIs](Libraries-and-APIs)**
 
 ## Upgrading
 * **[Upgrading from v4.x to v5.x](Upgrade-from-v4-to-v5)**
+
+## Contributing
+* **[Contributing](Contributing)**

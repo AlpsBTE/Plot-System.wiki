@@ -10,7 +10,7 @@ companion-item:
   modelId: ''
 ```
 
-`material` must be a Bukkit material name ([list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)), or a custom head (see below). `modelId` may be an empty string, an integer, or a string resource-pack model id.
+`material` must be a Bukkit material name ([list](https://jd.papermc.io/paper/org/bukkit/inventory/ItemType.html#field-detail)), or a custom head (see below). `modelId` may be an empty string, an integer, or a string resource-pack model id.
 
 ## Custom heads
 
