@@ -1,12 +1,15 @@
 ## Getting Started
 * **[About The Project](https://github.com/AlpsBTE/Plot-System/wiki)**
 * **[Installation](https://github.com/AlpsBTE/Plot-System/wiki/Installation)**
-  * **[Organizing Worlds in a Separate Folder](https://github.com/AlpsBTE/Plot-System/wiki/Organizing-Worlds-in-a-Separate-Folder)**  
+* **[Plot Types](Plot-Types)**
+* **[Tutorials](Tutorials)**
+* **[Review System](Review-System)**
 
 ## Commands & Permissions
 * **[User Commands](User-Commands)**
 * **[Reviewer Commands](Reviewer-Commands)**
 * [Setup & Maintenance Commands](Setup-&-Maintenance-Commands)
+* **[Permissions](Permissions)**
 
 ## Configs
 * **[config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml)**
@@ -18,8 +21,8 @@
 * **[Troubleshooting](https://github.com/AlpsBTE/Plot-System/wiki/Troubleshooting)**
 
 ## Advanced
-* **[Database Structure](https://github.com/AlpsBTE/Plot-System/wiki/Database-Structure)**
+* **[Database Structure](Database-Structure)**
+* **[API & Integrations](API-and-Integrations)**
 
 ## Upgrading
-
 * **[Upgrading from v4.x to v5.x](Upgrade-from-v4-to-v5)**

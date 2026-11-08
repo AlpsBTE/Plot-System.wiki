@@ -15,11 +15,25 @@ These commands should normally only be available to trusted administrators.
 > plotsystem.admin.*
 > ```
 
+| Command | Permission | Description |
+| --- | --- | --- |
+| `/deleteplot <ID>` | `plotsystem.admin.deleteplot` | Deletes a plot from the system. |
+| `/setleaderboard <Name>` | `plotsystem.admin.setleaderboard` | Sets the position of a leaderboard hologram. |
+| `/preload` | `plotsystem.admin.preload` | Reloads the configuration and holograms. |
+
+---
+
+## Plot / World Maintenance
+
+> **Permission:** `plotsystem.admin.plotmaintenance`
+
 | Command | Description |
 | --- | --- |
-| `/deleteplot <ID>` | Deletes a plot from the system. |
-| `/setleaderboard <Name>` | Sets the position of a leaderboard hologram. |
-| `/preload` | Reloads the configuration and holograms. |
+| `/plotmaintenance cleanup <amount> [--dry-run]` | Deletes leftover finished one-plot (`P-`) worlds in batches. Use `--dry-run` / `--dry` to preview. |
+| `/plotmaintenance cim <cityId\|all> [--dry-run]` | Deletes and recreates City Inspiration Mode worlds, then re-pastes completed plots. Fails if any **in-progress** CIM plots exist for the target city (would wipe them). |
+| `/plotmaintenance repair <ID>` | Normalizes a completed schematic whose absolute min-Y drifted from the initial schematic, then re-pastes it. |
+
+Only one maintenance job runs at a time.
 
 ---
 
@@ -32,6 +46,8 @@ PlotSystem setup commands use the `/pss` command.
 > ```text
 > plotsystem.admin.pss.*
 > ```
+
+FTP / schematic-sync setup (`/pss ftp …`) was **removed in v5**. Schematics are stored in the database.
 
 ---
 
@@ -90,6 +106,8 @@ PlotSystem setup commands use the `/pss` command.
 | `/pss country remove <Country-Code>` | Removes a country. |
 | `/pss country setmaterial <Country-Code> <Material> <CustomModelData?>` | Changes the material used for a country. |
 
+Country **display names** live in LangLibs language files (`database.country.<CODE>.name`), not in the database. See [Translation](Translation).
+
 ---
 
 ## Cities
@@ -109,6 +127,8 @@ PlotSystem setup commands use the `/pss` command.
 | `/pss city setserver <City-ID> <Server-Name>` | Changes the server assigned to a city. |
 | `/pss city setbuildteam <City-ID> <BuildTeam-ID>` | Changes the build team assigned to a city. |
 | `/pss city setvisible <City-ID> <True/False>` | Changes whether a city is visible to players. |
+
+City **names/descriptions** live in language files (`database.city-project.<id>.*`), not PSS `setname` / `setdescription` (removed in v5).
 
 ---
 
@@ -145,6 +165,11 @@ PlotSystem setup commands use the `/pss` command.
 | `/pss review remove <Name>` | Removes a review criterion. |
 | `/pss review setoptional <Name> <Is-Optional>` | Changes whether a review criterion is optional. |
 
+> [!WARNING]
+> Due to a known quirk, `/pss review setoptional` currently checks `plotsystem.admin.pss.buildteam.setoptional` instead of a `…pss.review…` node. Grant that node (or `plotsystem.admin.pss.*`) if the command is denied unexpectedly.
+
+See [Review System](Review-System) for how criteria affect scores.
+
 ---
 
 # Permission Notes
@@ -164,4 +189,4 @@ PlotSystem setup commands use the `/pss` command.
 > plotsystem.admin.pss.buildteam
 > ```
 
-Wildcard permissions can be used to grant access to an entire command group.
+Wildcard permissions can be used to grant access to an entire command group. Full matrix: [Permissions](Permissions).

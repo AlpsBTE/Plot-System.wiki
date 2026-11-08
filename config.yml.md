@@ -23,9 +23,32 @@ Prevents beginners from generating difficult plots
 ---
 
 ```yml
+max-owned-active-plots: 1
+```
+Maximum owned plots that count toward the claim limit at the same time (`1`–`3`).
+
+Remaining builder slots can still be used when invited as a member on other players' plots.
+
+Set to `3` to restore the previous behaviour (one owned plot per builder slot).
+
+---
+
+```yml
+count-unreviewed-owned-plots: false
+```
+Whether submitted (`unreviewed`) owned plots count toward `max-owned-active-plots`.
+
+- `false` → only unfinished plots count; after submit the player can claim another owned plot (useful for application servers that need multiple finished plots but only one in progress)
+- `true` → unfinished and unreviewed both count (stricter; player must wait for review/accept/abandon)
+
+---
+
+```yml
 inactivity-interval: 14
 ```
 How many days of inactivity it will take before a claimed plot is automatically abandoned, -2 disables it
+
+Abandonment is an eligibility/policy check (hourly). Plot System does **not** send scheduled inactivity warning notifications — those belong to integrations using the [API](API-and-Integrations).
 
 ---
 
@@ -61,6 +84,8 @@ Will be repeated every x minutes; It uses the unfinished-plots string, set it to
 disable-city-inspiration-mode: false
 ```
 Disable the City Inspiration Mode (Beta) CIM completely for new plots (Temporary Config Setting)
+
+See [Plot Types](Plot-Types).
 
 ---
 
@@ -126,12 +151,63 @@ Shortlinks can be used for the plot links, providing an alternative to clicking 
 ---
 
 ```yml
+# map-links:
+#   links:
+#     googleMaps:
+#       enabled: true
+#     googleEarth:
+#       enabled: true
+#     osm:
+#       enabled: true
+#     appleLookAround:
+#       enabled: true
+#     mapillary:
+#       name: "Mapillary"
+#       url-template: "https://www.mapillary.com/app/?lat={lat}&lng={lon}&z=18"
+#       enabled: true
+```
+Optional overrides for map provider links shown when entering a plot / using `/plot links`.
+
+Defaults (Google Maps, Google Earth, OSM, Apple Look Around) are built in. Uncomment `map-links` to disable a provider or add custom ones.
+
+Supported placeholders in `url-template`: `{lat}`, `{lon}`.
+
+Players can also click coordinates in chat to copy them.
+
+---
+
+```yml
 tutorials:
   tutorial-enable: true
-  require-beginner-tutorial: true
+  beginner-tutorial:
+    required: true
+    # Only applies if 'required' is true
+    start-on-first-join: false
   tutorial-npc-name: 'Bob'
   tutorial-npc-texture: '<base64>'
   tutorial-npc-signature: '<base64>'
   tutorial-chat-prefix: '<dark_gray>[<gold>Tutorial</gold>] » </dark_gray>'
 ```
-You can disable the tutorial system here, or change the textures used by the NPCs in the beginner tutorial
+Disable tutorials globally with `tutorial-enable`, or require the beginner tutorial before claiming plots with `beginner-tutorial.required`.
+
+`start-on-first-join` only applies when the beginner tutorial is required. When `false` (default), new players are not auto-started into the tutorial on first join — they can still open it from the companion / `/tutorial`.
+
+> [!NOTE]
+> The old flat key `require-beginner-tutorial` was replaced by `beginner-tutorial.required` in v5.2.0. Migrate this **manually** in existing configs.
+
+See [Tutorials](Tutorials).
+
+---
+
+## Removed since v4
+
+These keys no longer exist and can be deleted from old configs:
+
+| Key | Was used for |
+| --- | --- |
+| `check-for-updates` | Update checker |
+| `sync-ftp-files.*` | FTP schematic sync |
+| `holograms.plots-leaderboard.*` | Second hologram |
+| `display-options.action-bar-enable` / `action-bar-radius` | Leaderboard action bar |
+
+`config-version` is currently `4.5` — do not change it manually.

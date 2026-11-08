@@ -1,28 +1,20 @@
 # Configure Custom Items
-The plotsystem allows you to customise almost every single item that you see.
-So for example if you want to change the item for the Companion, which on default is a `NETHER_STAR`, you can do so with the `items.yml`.
 
-Default for the companion item:
+The Plot System lets you customise almost every menu and hotspot item via `items.yml`.
+
+Each entry has:
+
 ```yaml
 companion-item:
   material: NETHER_STAR
   modelId: ''
 ```
 
-Suppose we want to change the companion item to be a `TOTEM_OF_UNDYING`, we would configure the `companion-item` entry as such:
-```yaml
-companion-item:
-  material: TOTEM_OF_UNDYING
-  modelId: ''
-```
-
-> [!NOTE]
-> The name for the material needs to match a bukkit material name. A list of all possible values can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+`material` must be a Bukkit material name ([list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)), or a custom head (see below). `modelId` may be an empty string, an integer, or a string resource-pack model id.
 
 ## Custom heads
-You can also use a custom player head using a [HeadDatabase](https://minecraft-heads.com/) ID.
 
-For this you need to set the material entry to be `head(<ID>)` where `<ID>` would be replaced with your ID of course.
+Set `material` to `head(<ID>)` to use a head from **HeadDatabase** and/or **HeadDB** (either soft-depend is enough):
 
 ```yaml
 companion-item:
@@ -30,19 +22,42 @@ companion-item:
   modelId: ''
 ```
 
-## Custom Model Data
-The PlotSystem also allows defining a custom model data ID or String. This is useful for custom resource packs.
+## Custom model data
 
-Example with a string:
 ```yaml
 companion-item:
   material: PAPER
   modelId: 'ui_companion'
 ```
 
-Example with a classic integer ID:
 ```yaml
 companion-item:
   material: PAPER
   modelId: 5001
 ```
+
+## Item keys
+
+Common keys (defaults ship in the jar):
+
+| Key | Used for |
+| --- | --- |
+| `companion-item` | Companion hotbar item |
+| `leaderboard-plot` / `leaderboard-score` | Leaderboard related items |
+| `plot-unfinished` / `plot-unreviewed` / `plot-completed` | Plot status icons |
+| `plot-type` / `plot-focus-mode` / `plot-city-inspiration-mode` | Plot type / view mode menu |
+| `plot-slot-empty` / `plot-slot-filled` | Builder slot icons |
+| `plot-submit` / `plot-undo-submit` / `plot-abandon` / `plot-teleport` | Plot action buttons (`plot-abandon` defaults to TNT) |
+| `menu-error` / `menu-close` / `menu-back` / `menu-next` / `menu-add` / `menu-remove` | Generic menu chrome |
+| `review-item` / `review-accuracy` / `review-block-palette` | Review 2.0 rating items |
+| `review-toggle-optional` / `review-toggle-required` / `review-toggle-checked` | Toggle criteria icons |
+| `review-point-zero` … `review-point-five` | Point selection wool |
+| `review-submit` / `review-info` / `review-info-plot` / `review-feedback` / `review-score` | Review UI |
+| `builder-utilities` / `filter-item` / `settings-item` / `random-plot-item` | Companion utilities |
+| `difficulty-automatic` / `difficulty-easy` / `difficulty-medium` / `difficulty-hard` | Difficulty picker |
+| `tutorial-item` / `language-item` | Tutorial & language buttons |
+
+> [!NOTE]
+> Old Review 1.0 keys such as `review-detailing`, `review-technique`, and `review-cancel` are gone. Use the Review 2.0 keys above.
+
+`config-version` is currently `1.3` — do not change it manually.
