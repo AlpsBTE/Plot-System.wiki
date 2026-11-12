@@ -17,6 +17,7 @@ Discord: @cinnazeyy, @r3tuxn & @zoriot — or open a GitHub issue.
 | Chat input / tutorial height fails | FreedomChat (or similar) + `enforce-secure-profile=false` |
 | Heads missing in menus | Install HeadDB and/or HeadDatabase |
 | MariaDB auth plugin errors after upgrade | Use Plot System **v5.2.1+** (Connector/J service files fix) |
+| Tutorial / activity timestamps off by hours | MC server and DB must share the same timezone (see [Installation](Installation)#configuring-the-plotsystem) |
 | Disk filling with FAWE clipboards | Disable FAWE disk clipboard on the plot server |
 | Leftover `P-` worlds after finishes | `/plotmaintenance cleanup <n> [--dry-run]` |
 | CIM world broken / height drift | `/plotmaintenance cim …` or `/plotmaintenance repair <ID>` |

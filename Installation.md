@@ -113,6 +113,13 @@ GRANT SELECT, INSERT, UPDATE, DELETE, CREATE ON plotsystem.* TO plotsystem@% WIT
 
 The database is created automatically if it does not exist.
 
+> [!IMPORTANT]
+> Keep the **Minecraft server and the database on the same timezone**. Plot System writes some timestamps from the JVM (`LocalDateTime.now()`), while MariaDB/MySQL may fill others with `CURRENT_TIMESTAMP` in the DB’s timezone. If those clocks disagree (common when the DB runs in Docker on UTC and the game server uses local time), tutorial / activity dates can be offset by hours.
+>
+> **Docker DB:** set `TZ` on the container (compose `environment: TZ: Europe/Vienna`, or `-e TZ=Europe/Vienna`), or mount `/etc/localtime`.
+>
+> **Host / JVM:** use the same zone on the OS (`timedatectl`) or start Java with `-Duser.timezone=Europe/Vienna`.
+
 > [!TIP]
 > Go through [config.yml](https://github.com/AlpsBTE/Plot-System/wiki/config.yml) and related config pages (`commands.yml`, `items.yml`) and verify the smaller settings.
 
